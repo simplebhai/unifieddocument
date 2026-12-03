@@ -10,7 +10,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 LEVELS = {1: "Regional plan (NCR)", 2: "State Act", 3: "State rules, policies and notifications", 4: "State byelaws",
-          5: "Master plan", 6: "Zonal plan", 7: "Project proposal", 9: "Reference / informational"}
+          5: "Master plan", 6: "Zonal plan", 7: "Project proposal", 8: "National model code / standard (advisory)",
+          9: "Reference / informational"}
 TOPICS = {
     "TOD and RRTS influence zones": "TOD transit oriented development RRTS station influence zone mixed use",
     "FAR and density": "FAR floor area ratio density group housing",

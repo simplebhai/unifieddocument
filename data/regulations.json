@@ -108,7 +108,7 @@
    "id": "far_bbl_purch",
    "doc_id": "up_bbl_2025",
    "category": "far",
-   "scope": "state",
+   "scope": "state:Uttar Pradesh",
    "title": "Purchasable, premium and green-building FAR",
    "summary": "How FAR above the base is bought; it applies to every use in the tables here.",
    "uses": null,
@@ -172,7 +172,7 @@
    "id": "far_bbl_resplot",
    "doc_id": "up_bbl_2025",
    "category": "far",
-   "scope": "state",
+   "scope": "state:Uttar Pradesh",
    "title": "Plotted residential",
    "summary": "Base FAR falls as plots get larger; the maximum is 2.25 to 2.50.",
    "uses": [
@@ -242,7 +242,7 @@
    "id": "far_bbl_gh",
    "doc_id": "up_bbl_2025",
    "category": "far",
-   "scope": "state",
+   "scope": "state:Uttar Pradesh",
    "title": "Group housing",
    "summary": "Base 1.50 in built-up areas and 2.50 elsewhere; the maximum rises with road width and is unrestricted on 45 m roads.",
    "uses": [
@@ -397,7 +397,7 @@
    "id": "far_bbl_comm",
    "doc_id": "up_bbl_2025",
    "category": "far",
-   "scope": "state",
+   "scope": "state:Uttar Pradesh",
    "title": "Commercial",
    "summary": "Base 1.50 to 3.00 depending on type and area; maximum by road width.",
    "uses": [
@@ -526,7 +526,7 @@
    "id": "far_bbl_office",
    "doc_id": "up_bbl_2025",
    "category": "far",
-   "scope": "state",
+   "scope": "state:Uttar Pradesh",
    "title": "Office buildings",
    "summary": "Base 2.00 (built-up) or 2.50 (non-built-up); needs an 18 m road.",
    "uses": [
@@ -601,7 +601,7 @@
    "id": "far_bbl_ind",
    "doc_id": "up_bbl_2025",
    "category": "far",
-   "scope": "state",
+   "scope": "state:Uttar Pradesh",
    "title": "Industrial",
    "summary": "Base 2.00 to 2.50 for industrial buildings and 3.00 for flatted factories, MSME and data centres.",
    "uses": [
@@ -697,7 +697,7 @@
    "id": "far_bbl_mixed",
    "doc_id": "up_bbl_2025",
    "category": "far",
-   "scope": "state",
+   "scope": "state:Uttar Pradesh",
    "title": "Mixed use",
    "summary": "Base 2.00 (built-up) or 2.50 (non-built-up), rising to 7.00 or 8.75 on 24 to 45 m roads.",
    "uses": [
@@ -792,7 +792,7 @@
    "id": "far_bbl_inst",
    "doc_id": "up_bbl_2025",
    "category": "far",
-   "scope": "state",
+   "scope": "state:Uttar Pradesh",
    "title": "Institutional",
    "summary": "Hospitals and colleges: base 1.00 to 2.50, maximum by road width.",
    "uses": [
@@ -921,7 +921,7 @@
    "id": "far_bbl_wh",
    "doc_id": "up_bbl_2025",
    "category": "far",
-   "scope": "state",
+   "scope": "state:Uttar Pradesh",
    "title": "Warehousing and storage",
    "summary": "Fixed FAR with no purchasable increase.",
    "uses": [
@@ -973,7 +973,7 @@
    "id": "far_bbl_tod",
    "doc_id": "up_bbl_2025",
    "category": "far",
-   "scope": "state",
+   "scope": "state:Uttar Pradesh",
    "title": "TOD zone multiplier",
    "summary": "Inside a TOD zone the maximum FAR is a multiple of the base FAR, set by road width.",
    "uses": null,
@@ -1186,7 +1186,7 @@
    "id": "far_notif",
    "doc_id": "up_far_notification",
    "category": "far",
-   "scope": "state",
+   "scope": "state:Uttar Pradesh",
    "title": "Notification on FAR in group housing maps",
    "summary": "A scanned Hindi notification. Its figures cannot be read reliably by machine, so none are shown.",
    "uses": [
@@ -1210,7 +1210,7 @@
    "id": "ch_bbl",
    "doc_id": "up_bbl_2025",
    "category": "coverage_height",
-   "scope": "state",
+   "scope": "state:Uttar Pradesh",
    "title": "Ground coverage and building height",
    "summary": "No fixed coverage for most uses: whatever remains after setbacks. Height is unrestricted except for plotted housing.",
    "uses": null,
@@ -1432,7 +1432,7 @@
    "id": "sr_bbl_setbacks",
    "doc_id": "up_bbl_2025",
    "category": "setbacks_roads",
-   "scope": "state",
+   "scope": "state:Uttar Pradesh",
    "title": "Setbacks",
    "summary": "Setbacks by plot size, for buildings up to 15 m (17.5 m for multi-unit plots).",
    "uses": null,
@@ -1601,7 +1601,7 @@
    "id": "sr_bbl_roads",
    "doc_id": "up_bbl_2025",
    "category": "setbacks_roads",
-   "scope": "state",
+   "scope": "state:Uttar Pradesh",
    "title": "Minimum road width",
    "summary": "The existing road a plot must front, by use.",
    "uses": null,
@@ -1797,7 +1797,7 @@
    "id": "lu_bbl",
    "doc_id": "up_bbl_2025",
    "category": "landuse",
-   "scope": "state",
+   "scope": "state:Uttar Pradesh",
    "title": "Model Zoning Regulations 2025",
    "summary": "Sixteen standard use zones. Each activity is permitted, permitted with conditions, or prohibited in each zone.",
    "uses": null,
@@ -1868,7 +1868,7 @@
    "id": "lu_bbl_mix",
    "doc_id": "up_bbl_2025",
    "category": "landuse",
-   "scope": "state",
+   "scope": "state:Uttar Pradesh",
    "title": "Mixed use and TOD mixing",
    "summary": "What may and may not be mixed in one development.",
    "uses": null,
@@ -2024,7 +2024,7 @@
    "id": "tod_bbl",
    "doc_id": "up_bbl_2025",
    "category": "tod",
-   "scope": "state",
+   "scope": "state:Uttar Pradesh",
    "title": "TOD under the Byelaws 2025",
    "summary": "Applies in TOD zones shown in a master plan or notified by the Government.",
    "uses": null,
@@ -2228,7 +2228,7 @@
    "id": "vc_tdr",
    "doc_id": "up_tdr_2022",
    "category": "value_capture",
-   "scope": "state",
+   "scope": "state:Uttar Pradesh",
    "title": "Transferable Development Rights Byelaws 2022",
    "summary": "A scanned Hindi document. It is searchable in the Ask tab, but its figures cannot be read reliably by machine, so none are shown.",
    "uses": null,
@@ -2248,7 +2248,7 @@
    "id": "vc_lps",
    "doc_id": "up_lps_2024_draft",
    "category": "value_capture",
-   "scope": "state",
+   "scope": "state:Uttar Pradesh",
    "title": "Land Pooling Scheme Policy 2024 (draft)",
    "summary": "A scanned Hindi draft policy. Searchable in the Ask tab; no figures shown for the same reason.",
    "uses": null,
@@ -2268,7 +2268,7 @@
    "id": "pk_gen",
    "doc_id": "up_bbl_2025",
    "category": "parking",
-   "scope": "state",
+   "scope": "state:Uttar Pradesh",
    "title": "Parking: space standards and rules",
    "summary": "Every parking requirement is counted in equivalent car spaces (ECS). A separate parking plan is submitted with group housing, commercial, institutional, office and other multi-storey maps.",
    "uses": null,
@@ -2338,7 +2338,7 @@
    "id": "pk_res",
    "doc_id": "up_bbl_2025",
    "category": "parking",
-   "scope": "state",
+   "scope": "state:Uttar Pradesh",
    "title": "Parking: housing",
    "summary": "From 1.00 to 1.50 ECS per dwelling unit by unit size; less for EWS and LIG.",
    "uses": [
@@ -2434,7 +2434,7 @@
    "id": "pk_comm",
    "doc_id": "up_bbl_2025",
    "category": "parking",
-   "scope": "state",
+   "scope": "state:Uttar Pradesh",
    "title": "Parking: commercial",
    "summary": "From 1 to 3 ECS per 100 sq m of floor area, by type; malls need the most.",
    "uses": [
@@ -2511,7 +2511,7 @@
    "id": "pk_off",
    "doc_id": "up_bbl_2025",
    "category": "parking",
-   "scope": "state",
+   "scope": "state:Uttar Pradesh",
    "title": "Parking: offices",
    "summary": "2.00 ECS per 100 sq m in metros and 1.50 elsewhere.",
    "uses": [
@@ -2547,7 +2547,7 @@
    "id": "pk_inst",
    "doc_id": "up_bbl_2025",
    "category": "parking",
-   "scope": "state",
+   "scope": "state:Uttar Pradesh",
    "title": "Parking: institutional and community buildings",
    "summary": "Rates by health, education and public-amenity use; hospitals and schools also need ambulance or bus bays.",
    "uses": [
@@ -2605,7 +2605,7 @@
    "id": "pk_ind",
    "doc_id": "up_bbl_2025",
    "category": "parking",
-   "scope": "state",
+   "scope": "state:Uttar Pradesh",
    "title": "Parking: industry, storage and recreation",
    "summary": "1 ECS per 200 to 300 sq m for industry; 2.0 per 100 sq m for freight complexes and cold storage.",
    "uses": [
@@ -2666,7 +2666,7 @@
    "id": "bs_bbl",
    "doc_id": "up_bbl_2025",
    "category": "parking",
-   "scope": "state",
+   "scope": "state:Uttar Pradesh",
    "title": "Basements",
    "summary": "Up to three levels, within the setbacks and 2 m clear of every plot boundary; how many depends on plot area and use.",
    "uses": null,
@@ -2745,7 +2745,7 @@
    "id": "lay_bbl",
    "doc_id": "up_bbl_2025",
    "category": "layout",
-   "scope": "state",
+   "scope": "state:Uttar Pradesh",
    "title": "Layouts, access roads and subdivision",
    "summary": "A layout map is required for any development of a tract; the access road and the internal roads grow with the scheme size.",
    "uses": null,
@@ -2847,7 +2847,7 @@
    "id": "os_bbl",
    "doc_id": "up_bbl_2025",
    "category": "open_green",
-   "scope": "state",
+   "scope": "state:Uttar Pradesh",
    "title": "Parks, open space and trees",
    "summary": "A zone reserves at least 5% as parks; a layout over 3000 sq m reserves 10% or 15% of its area; plots must plant trees by size.",
    "uses": null,
@@ -3007,7 +3007,7 @@
    "id": "cf_bbl",
    "doc_id": "up_bbl_2025",
    "category": "community",
-   "scope": "state",
+   "scope": "state:Uttar Pradesh",
    "title": "Community and social infrastructure standards",
    "summary": "Each facility has a population threshold and a minimum plot area; these set how much land a layout must keep for schools, health care and services.",
    "uses": null,
@@ -3115,7 +3115,7 @@
    "id": "ah_bbl",
    "doc_id": "up_bbl_2025",
    "category": "affordable",
-   "scope": "state",
+   "scope": "state:Uttar Pradesh",
    "title": "EWS, LIG and affordable housing",
    "summary": "Housing projects reserve 10% of units each for EWS and LIG, or pay a shelter fee; affordable schemes are exempt and get higher base FAR.",
    "uses": [
@@ -3210,7 +3210,7 @@
    "id": "env_bbl",
    "doc_id": "up_bbl_2025",
    "category": "environment",
-   "scope": "state",
+   "scope": "state:Uttar Pradesh",
    "title": "Water, energy and environmental conditions",
    "summary": "Rainwater harvesting, solar power and energy-code compliance are set by plot size and built-up area.",
    "uses": null,
@@ -3278,7 +3278,7 @@
    "id": "fire_bbl",
    "doc_id": "up_bbl_2025",
    "category": "fire",
-   "scope": "state",
+   "scope": "state:Uttar Pradesh",
    "title": "Fire prevention and life safety",
    "summary": "Every building must meet the UP Fire and Emergency Services Act 2022 and Rules 2024; the owner or occupier is liable, and the completion certificate depends on compliance.",
    "uses": null,
@@ -3311,7 +3311,7 @@
    "id": "her_bbl",
    "doc_id": "up_bbl_2025",
    "category": "heritage",
-   "scope": "state",
+   "scope": "state:Uttar Pradesh",
    "title": "Heritage sites and riverbanks",
    "summary": "No permission inside the prohibited area of an ASI-protected monument; the regulated area needs an Archaeology Department no-objection.",
    "uses": null,
@@ -3345,7 +3345,7 @@
    "id": "fee_bbl",
    "doc_id": "up_bbl_2025",
    "category": "fees",
-   "scope": "state",
+   "scope": "state:Uttar Pradesh",
    "title": "Permit, subdivision, impact and shelter fees",
    "summary": "Fees come from several heads; the Byelaws give formulas, with rates set by circle rate.",
    "uses": null,
@@ -3419,7 +3419,7 @@
    "id": "fee_luc",
    "doc_id": "up_luc_rule_2014",
    "category": "fees",
-   "scope": "state",
+   "scope": "state:Uttar Pradesh",
    "title": "Land Use Conversion Charges Rule 2014",
    "summary": "A scanned Hindi rule. It is searchable in the Ask tab, but its rates cannot be read reliably by machine, so none are shown.",
    "uses": null,
@@ -3439,7 +3439,7 @@
    "id": "fee_dev",
    "doc_id": "up_devfee_2014",
    "category": "fees",
-   "scope": "state",
+   "scope": "state:Uttar Pradesh",
    "title": "Development Fee Rules 2014",
    "summary": "A scanned Hindi rule. It is searchable in the Ask tab, but its rates cannot be read reliably by machine, so none are shown.",
    "uses": null,
@@ -3459,7 +3459,7 @@
    "id": "proc_bbl",
    "doc_id": "up_bbl_2025",
    "category": "process",
-   "scope": "state",
+   "scope": "state:Uttar Pradesh",
    "title": "Permissions, appeals and architectural control",
    "summary": "Standard designs get automatic approval on small residential plots; completion certificate decisions can be appealed.",
    "uses": null,
@@ -3493,7 +3493,7 @@
    "id": "vc_bbl",
    "doc_id": "up_bbl_2025",
    "category": "value_capture",
-   "scope": "state",
+   "scope": "state:Uttar Pradesh",
    "title": "Compensatory, purchasable and green-building FAR",
    "summary": "Ways the Byelaws let a developer buy or earn FAR above the base.",
    "uses": null,
@@ -3564,6 +3564,4201 @@
    ],
    "requires_tod": false,
    "quality": "krutidev"
+  },
+  {
+   "id": "far_mpd_plot",
+   "doc_id": "dda_mpd2047",
+   "category": "far",
+   "scope": "state:Delhi",
+   "title": "Delhi: plotted housing (MPD-2047)",
+   "summary": "Max FAR falls from 350 on plots up to 100 sq m to 200 above 750 sq m; coverage 90% to 50%.",
+   "uses": [
+    "residential_plotted"
+   ],
+   "tables": [
+    {
+     "title": "Table 7.2: plotted housing",
+     "columns": [
+      "Plot area (sq m)",
+      "Max ground coverage",
+      "Max FAR",
+      "Max dwelling units"
+     ],
+     "rows": [
+      [
+       "Up to 50",
+       "90%",
+       "350",
+       "3"
+      ],
+      [
+       "50–100",
+       "90%",
+       "350",
+       "4"
+      ],
+      [
+       "100–250",
+       "75%",
+       "300",
+       "4"
+      ],
+      [
+       "250–750",
+       "75%",
+       "225",
+       "5"
+      ],
+      [
+       "750–1000",
+       "50%",
+       "200",
+       "7"
+      ],
+      [
+       "1000–1500",
+       "50%",
+       "200",
+       "7"
+      ],
+      [
+       "1500–2250",
+       "50%",
+       "200",
+       "10"
+      ],
+      [
+       "2250–3750",
+       "50%",
+       "200",
+       "10"
+      ],
+      [
+       "Above 3750",
+       "50%",
+       "200",
+       "10"
+      ]
+     ]
+    }
+   ],
+   "conditions": [
+    "Maximum height 15 m (G+3) without stilt, 17.5 m (stilt+4) with stilt parking; stilt is mandatory on plots above 100 and up to 750 sq m (p.157).",
+    "Minimum residential plot 32 sq m; no subdivision of plots; amalgamation of two plots up to 64 sq m allowed (p.157).",
+    "Dwelling unit taken as 4.5 persons and servant quarter 2.25 for density (p.157)."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 186,
+     "ref": "Table 7.2"
+    },
+    {
+     "page": 187,
+     "ref": "Table 7.2 and other controls"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "far_mpd_gh",
+   "doc_id": "dda_mpd2047",
+   "category": "far",
+   "scope": "state:Delhi",
+   "title": "Delhi: group housing (MPD-2047)",
+   "summary": "Ground coverage 40%, FAR 200 (300 for affordable rental housing complexes), no height limit.",
+   "uses": [
+    "group_housing"
+   ],
+   "tables": [
+    {
+     "title": "Table 7.4",
+     "columns": [
+      "Use premise",
+      "Max ground coverage",
+      "Max FAR",
+      "Height"
+     ],
+     "rows": [
+      [
+       "Group housing, studio apartments, hostel, State Bhawan",
+       "40% (50% State Bhawan)",
+       "200",
+       "No restriction"
+      ],
+      [
+       "Affordable Rental Housing Complex (ARHC)",
+       "40%",
+       "300",
+       "No restriction"
+      ],
+      [
+       "Dharamshala, guest house, lodging (Table 7.5)",
+       "40%",
+       "150",
+       "15 m"
+      ]
+     ]
+    }
+   ],
+   "conditions": [
+    "Minimum plot 3000 sq m on an 18 m road; 2000 sq m on a 12 m road in Lal Dora (p.159).",
+    "Retail shops up to 1.5% of FAR or 1000 sq m, whichever is less (p.159).",
+    "Minimum 15% FAR over and above the permissible FAR must be built as EWS / community-service-personnel units of 25–30 sq m carpet area (p.159)."
+   ],
+   "incentives": [
+    "400 sq m or 5% of FAR, whichever is higher, free of FAR for community facilities; a further 150 sq m free for sports facilities (p.159)."
+   ],
+   "cites": [
+    {
+     "page": 188,
+     "ref": "Table 7.4"
+    },
+    {
+     "page": 189,
+     "ref": "other controls (a)–(f)"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "far_mpd_comm",
+   "doc_id": "dda_mpd2047",
+   "category": "far",
+   "scope": "state:Delhi",
+   "title": "Delhi: commercial centres (MPD-2047)",
+   "summary": "Convenience and local shopping 150, community and district centres 200, hotels 325–375, data centres 400.",
+   "uses": [
+    "commercial",
+    "office"
+   ],
+   "tables": [
+    {
+     "title": "Tables 8.2–8.6: commercial centres",
+     "columns": [
+      "Use premise",
+      "Max ground coverage",
+      "Max FAR",
+      "Height"
+     ],
+     "rows": [
+      [
+       "Convenience / local shopping centre",
+       "50%",
+       "150",
+       "NR"
+      ],
+      [
+       "Service market, informal bazaar",
+       "50%",
+       "100",
+       "NR"
+      ],
+      [
+       "Community centre, district centre",
+       "50%",
+       "200",
+       "NR"
+      ],
+      [
+       "Connaught Place retail plots",
+       "25%",
+       "150",
+       "NR (existing height)"
+      ],
+      [
+       "Asaf Ali Road strip",
+       "80%",
+       "200",
+       "20 m"
+      ]
+     ]
+    },
+    {
+     "title": "Tables 8.11–8.14: hotels",
+     "columns": [
+      "Use premise",
+      "Max ground coverage",
+      "Max FAR",
+      "Height"
+     ],
+     "rows": [
+      [
+       "Hotel, road below 30 m",
+       "50%",
+       "325",
+       "NR"
+      ],
+      [
+       "Hotel, road 30 m and above",
+       "50%",
+       "375",
+       "NR"
+      ],
+      [
+       "Service apartment",
+       "50%",
+       "225",
+       "NR"
+      ],
+      [
+       "Budget hotel",
+       "50%",
+       "200",
+       "NR"
+      ],
+      [
+       "Motel (no new motels)",
+       "40%",
+       "175",
+       "NR"
+      ]
+     ]
+    },
+    {
+     "title": "Clause 13.2: data centre",
+     "columns": [
+      "Use premise",
+      "Max ground coverage",
+      "Max FAR",
+      "Height"
+     ],
+     "rows": [
+      [
+       "Data centre in industrial, commercial or PSP zone",
+       "70%",
+       "400",
+       "NR"
+      ]
+     ]
+    }
+   ],
+   "conditions": [
+    "Minimum plot: CSC 1000 sq m on 12 m, LSC 3000 sq m on 18 m, community centre 2 ha on 24 m, district centre 10 ha on 30 m (p.165–166).",
+    "Group housing up to 40% of the commercial FAR is allowed in centres larger than 2 ha (p.167).",
+    "Hotels may use up to 40% of FAR for offices and retail; data centre needs 1000 sq m on an 18 m road (p.172, p.224)."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 197,
+     "ref": "Tables 8.2–8.4"
+    },
+    {
+     "page": 198,
+     "ref": "Table 8.5"
+    },
+    {
+     "page": 199,
+     "ref": "Table 8.6"
+    },
+    {
+     "page": 204,
+     "ref": "Table 8.11"
+    },
+    {
+     "page": 205,
+     "ref": "Tables 8.12–8.13"
+    },
+    {
+     "page": 206,
+     "ref": "Table 8.14"
+    },
+    {
+     "page": 264,
+     "ref": "§13.2"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "far_mpd_ind",
+   "doc_id": "dda_mpd2047",
+   "category": "far",
+   "scope": "state:Delhi",
+   "title": "Delhi: industrial (MPD-2047)",
+   "summary": "Plotted industry: coverage 100% to 40% by plot size, FAR 200; integrated industrial park FAR 200 at 40% coverage.",
+   "uses": [
+    "industrial"
+   ],
+   "tables": [
+    {
+     "title": "Table 9.2: industrial plotted (coverage by plot size)",
+     "columns": [
+      "Plot size (sq m)",
+      "Max ground coverage",
+      "Max FAR",
+      "Min ROW"
+     ],
+     "rows": [
+      [
+       "Up to 50",
+       "100%",
+       "200",
+       "9 m"
+      ],
+      [
+       "50–400",
+       "70%",
+       "200",
+       "9 m (up to 100 sq m) / 12 m"
+      ],
+      [
+       "400–2000",
+       "50%",
+       "200",
+       "12 m"
+      ],
+      [
+       "Above 2000",
+       "40%",
+       "200",
+       "24 m (up to 2 ha) / 30 m"
+      ]
+     ]
+    },
+    {
+     "title": "Table 9.4: integrated industrial park / township",
+     "columns": [
+      "Min area",
+      "Max ground coverage",
+      "Scheme FAR",
+      "Min ROW"
+     ],
+     "rows": [
+      [
+       "20,000 sq m",
+       "40%",
+       "200",
+       "30 m"
+      ]
+     ]
+    }
+   ],
+   "conditions": [
+    "Industrial flatted: 400–2000 sq m plots on 12 m roads, coverage 40%; larger plots need 24 m / 30 m roads (p.176–177). The FAR column is merged in the extracted text; verify on p.176.",
+    "Co-working up to 10% of FAR; incidental storage up to 25%; industrial plots of 5000 sq m and above may add 15% FAR for worker housing (p.177).",
+    "Use conversion to commercial or PSP on 2000 sq m plots on 24 m roads, capped at FAR 200; to group housing on 3000 sq m plots on 24 m roads, 1.5 times group-housing FAR on redevelopment, max 400 for Supreme Court relocation plots (p.178).",
+    "New industry in Delhi is restricted to hi-tech and service industries; FAR split in a park: industrial 60–65%, residential 15–20% (p.180)."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 210,
+     "ref": "Table 9.2"
+    },
+    {
+     "page": 211,
+     "ref": "other controls"
+    },
+    {
+     "page": 212,
+     "ref": "§9.1.3 use conversion"
+    },
+    {
+     "page": 214,
+     "ref": "Tables 9.4–9.5"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "far_mpd_wh",
+   "doc_id": "dda_mpd2047",
+   "category": "far",
+   "scope": "state:Delhi",
+   "title": "Delhi: warehousing and freight (MPD-2047)",
+   "summary": "Warehouse plots: FAR 140 up to 500 sq m, 120 to 2000 sq m, 100 above; warehousing scheme 20,000 sq m at 70% coverage.",
+   "uses": [
+    "warehousing"
+   ],
+   "tables": [
+    {
+     "title": "Table 8.9",
+     "columns": [
+      "Use premise",
+      "Min plot / ROW",
+      "Max ground coverage",
+      "Max FAR"
+     ],
+     "rows": [
+      [
+       "Integrated freight complex, wholesale market, warehousing scheme",
+       "20,000 sq m, 30 m ROW",
+       "70%",
+       "100"
+      ],
+      [
+       "Warehouse / godown / cold storage up to 500 sq m",
+       "12 m ROW",
+       "–",
+       "140"
+      ],
+      [
+       "500–2000 sq m",
+       "18 m ROW",
+       "–",
+       "120"
+      ],
+      [
+       "Above 2000 sq m",
+       "24 m ROW",
+       "–",
+       "100"
+      ]
+     ]
+    }
+   ],
+   "conditions": [
+    "Warehouse plots may use 25% of FAR for office and retail; 50% on plots of 1 ha and above with direct access from a 30 m road (p.171).",
+    "Front setback of at least 3 m with retractable gates on plots up to 2000 sq m (p.171)."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 202,
+     "ref": "Table 8.9"
+    },
+    {
+     "page": 203,
+     "ref": "other controls"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "far_mpd_lda",
+   "doc_id": "dda_mpd2047",
+   "category": "far",
+   "scope": "state:Delhi",
+   "title": "Delhi: Low Density Area (MPD-2047)",
+   "summary": "Minimum plot 10,000 sq m; FAR 10 residential, 120 PSP, 100 godowns, 60 commercial, 30 recreational.",
+   "uses": null,
+   "tables": [
+    {
+     "title": "§4.4.3: development controls in LDA",
+     "columns": [
+      "Use",
+      "Min plot",
+      "FAR"
+     ],
+     "rows": [
+      [
+       "Residential",
+       "10,000 sq m",
+       "10 (one dwelling unit)"
+      ],
+      [
+       "PSP (health care etc.)",
+       "10,000 sq m",
+       "120"
+      ],
+      [
+       "Recreational",
+       "10,000 sq m",
+       "30"
+      ],
+      [
+       "Standalone godowns",
+       "10,000 sq m",
+       "100"
+      ],
+      [
+       "Commercial (retail, agro)",
+       "10,000 sq m",
+       "60"
+      ]
+     ]
+    }
+   ],
+   "conditions": [],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 136,
+     "ref": "§4.4.3, Table 4.4.1"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "ch_mpd",
+   "doc_id": "dda_mpd2047",
+   "category": "coverage_height",
+   "scope": "state:Delhi",
+   "title": "Delhi: coverage and height (MPD-2047)",
+   "summary": "Coverage is fixed per use premise (40% group housing, 50% commercial, 40–100% industrial); height is unrestricted except plotted housing (15 / 17.5 m) and a few premises.",
+   "uses": null,
+   "tables": [],
+   "conditions": [
+    "Height is subject to clearance from statutory bodies in every chapter (p.162, p.167, p.174).",
+    "Buildings of more than 100 floors are 'tall buildings', encouraged along mass transit corridors (§13.1.1, p.222).",
+    "Basement is free of FAR when used for parking, services or storage; ESS, fire installations and underground tanks count in neither coverage nor FAR (§13.1.3, p.223).",
+    "50% coverage is inclusive of atrium; 25% of coverage under an atrium counts as FAR (p.167)."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 187,
+     "ref": "Table 7.2 note (iv)"
+    },
+    {
+     "page": 262,
+     "ref": "§13.1.1"
+    },
+    {
+     "page": 263,
+     "ref": "§13.1.3"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "sb_mpd",
+   "doc_id": "dda_mpd2047",
+   "category": "setbacks_roads",
+   "scope": "state:Delhi",
+   "title": "Delhi: setbacks (MPD-2047)",
+   "summary": "Plotted housing: 0 m up to 100 sq m rising to 15 / 9 m above 10,000 sq m; other uses from 3 m front on 60–150 sq m to 15 / 12 m above 10,000 sq m.",
+   "uses": null,
+   "tables": [
+    {
+     "title": "Table 7.3: plotted housing (front / rear / side 1 / side 2, m)",
+     "columns": [
+      "Plot size (sq m)",
+      "Front",
+      "Rear",
+      "Side 1",
+      "Side 2"
+     ],
+     "rows": [
+      [
+       "Up to 100",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "100–250",
+       "3",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "250–500",
+       "3",
+       "3",
+       "3",
+       "0"
+      ],
+      [
+       "500–2000",
+       "6",
+       "3",
+       "3",
+       "3"
+      ],
+      [
+       "2000–10,000",
+       "9",
+       "6",
+       "6",
+       "6"
+      ],
+      [
+       "Above 10,000",
+       "15",
+       "9",
+       "9",
+       "9"
+      ]
+     ]
+    },
+    {
+     "title": "Table 13.1: other than plotted housing (m)",
+     "columns": [
+      "Plot size (sq m)",
+      "Front",
+      "Rear",
+      "Side 1",
+      "Side 2"
+     ],
+     "rows": [
+      [
+       "Up to 60",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "60–150",
+       "3",
+       "1.5 avg",
+       "–",
+       "–"
+      ],
+      [
+       "150–300",
+       "4",
+       "2 avg",
+       "–",
+       "–"
+      ],
+      [
+       "300–500",
+       "4",
+       "3",
+       "3",
+       "–"
+      ],
+      [
+       "500–2000",
+       "6",
+       "3",
+       "3",
+       "3"
+      ],
+      [
+       "2000–10,000",
+       "9",
+       "6",
+       "6",
+       "6"
+      ],
+      [
+       "Above 10,000",
+       "15",
+       "12",
+       "12",
+       "12"
+      ]
+     ]
+    }
+   ],
+   "conditions": [
+    "Industrial plots of 300–500 sq m need only front and rear setbacks (p.222).",
+    "If coverage cannot be achieved, the setbacks of the preceding category may be used; DDA's Technical Committee may relax setbacks, coverage and height (p.223).",
+    "Minimum ROW: group housing 18 m, LSC 18 m, CSC 12 m, community centre 24 m, district centre 30 m, hotel 18 m, new industrial estates 30 m (p.159, 165–166, 172, 181)."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 188,
+     "ref": "Table 7.3"
+    },
+    {
+     "page": 262,
+     "ref": "Table 13.1"
+    },
+    {
+     "page": 263,
+     "ref": "notes"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "park_mpd",
+   "doc_id": "dda_mpd2047",
+   "category": "parking",
+   "scope": "state:Delhi",
+   "title": "Delhi: parking norms (MPD-2047)",
+   "summary": "Group housing 1–2 ECS per unit by size, commercial 2–3 ECS per 100 sq m, industrial 2, hotel 3, office 1; 30% metro deduction within 500 m.",
+   "uses": null,
+   "tables": [
+    {
+     "title": "Table 11.7 (selected rows)",
+     "columns": [
+      "Use premise",
+      "Parking",
+      "Metro / MLP deduction"
+     ],
+     "rows": [
+      [
+       "Group housing, EWS / CSP unit",
+       "0.5 ECS per DU",
+       "no"
+      ],
+      [
+       "Group housing, DU 40–100 sq m carpet",
+       "1.0 ECS per DU",
+       "no"
+      ],
+      [
+       "Group housing, DU 100–200 sq m",
+       "2.0 ECS per DU",
+       "no"
+      ],
+      [
+       "Group housing, DU above 200 sq m",
+       "2.0 ECS + 1.0 per 100 sq m",
+       "no"
+      ],
+      [
+       "Plotted housing",
+       "1 ECS up to 250 sq m; 2 ECS 250–300; 1 ECS per 100 sq m FAR above 300",
+       "no"
+      ],
+      [
+       "Studio apartment, ARHC, hostel",
+       "1.0 / 0.5 / 0.5 ECS per 100 sq m",
+       "metro only (studio, hostel)"
+      ],
+      [
+       "CSC, LSC, service market",
+       "2.0 ECS per 100 sq m",
+       "no"
+      ],
+      [
+       "Community centre, district centre, CBD",
+       "3.0 ECS per 100 sq m",
+       "yes"
+      ],
+      [
+       "Hotel / budget hotel",
+       "3.0 / 1.33 ECS per 100 sq m",
+       "no / metro"
+      ],
+      [
+       "Industrial",
+       "2.0 ECS per 100 sq m",
+       "yes"
+      ],
+      [
+       "Integrated office",
+       "1.0 ECS per 100 sq m",
+       "yes"
+      ],
+      [
+       "Hospital / government hospital",
+       "3.0 / 1.0 ECS per 100 sq m",
+       "yes"
+      ]
+     ]
+    },
+    {
+     "title": "Table 11.5: area per ECS",
+     "columns": [
+      "Type",
+      "sq m per ECS"
+     ],
+     "rows": [
+      [
+       "Open",
+       "23"
+      ],
+      [
+       "Ground floor covered",
+       "28"
+      ],
+      [
+       "Basement",
+       "32"
+      ],
+      [
+       "Multi-level with ramps",
+       "30"
+      ],
+      [
+       "Automated multilevel with lifts",
+       "16"
+      ]
+     ]
+    }
+   ],
+   "conditions": [
+    "Default where not prescribed: 2.0 ECS per 100 sq m (1.0 for government) (Table 11.4, p.195).",
+    "Metro deduction 30% within 500 m of a station, 15% at 500–800 m; 10% if a multi-level parking is within 1 km; both need at least 50% of the plot inside the distance (p.197).",
+    "Parking area is free of FAR; 5% of parking for EV charging in public buildings with more than 100 vehicles (p.196)."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 233,
+     "ref": "Table 11.4"
+    },
+    {
+     "page": 234,
+     "ref": "Table 11.5"
+    },
+    {
+     "page": 235,
+     "ref": "§11.1.3, Table 11.7"
+    },
+    {
+     "page": 236,
+     "ref": "Table 11.7"
+    },
+    {
+     "page": 237,
+     "ref": "Table 11.7"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "tod_mpd",
+   "doc_id": "dda_mpd2047",
+   "category": "tod",
+   "scope": "state:Delhi",
+   "title": "Delhi: TOD policy (MPD-2047, ch. 4.2)",
+   "summary": "TOD zone 500 m either side of metro corridors and 500 m around RRTS, rail and HSR stations; base FAR 400, max 500; 40% coverage; 65% of FAR as units under 60 sq m carpet.",
+   "uses": null,
+   "tables": [
+    {
+     "title": "§4.2.3 TOD norms",
+     "columns": [
+      "Parameter",
+      "Norm"
+     ],
+     "rows": [
+      [
+       "TOD zone",
+       "500 m wide corridor either side of metro centreline; 500 m radius node at RRTS / railway / HSR stations"
+      ],
+      [
+       "TOD plot",
+       "Minimum 2000 sq m, at least 50% inside the zone, 18 m access road"
+      ],
+      [
+       "FAR",
+       "Base 400 (TOD charges payable even if less is built); maximum 500 with additional FAR charges"
+      ],
+      [
+       "Use mix",
+       "Min 65% residential units under 60 sq m carpet; min 10% local commercial and facilities; 25% free"
+      ],
+      [
+       "Ground coverage",
+       "Max 40%"
+      ],
+      [
+       "Setbacks",
+       "9 / 6 / 6 m (2000–10,000 sq m); 15 / 12 / 12 m above 10,000 sq m"
+      ],
+      [
+       "Green space",
+       "Min 10% of the project"
+      ],
+      [
+       "Parking",
+       "1 ECS per 100 sq m FAR; 30% public parking in mixed schemes above 1 ha"
+      ]
+     ]
+    }
+   ],
+   "conditions": [
+    "Not applicable in environmentally sensitive areas, Zone O, Low Density Area, monument prohibited areas, Civil Lines and Lutyens bungalow zones, cantonment (p.98).",
+    "Participation is voluntary; the TOD project supersedes the land use (p.98)."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 120,
+     "ref": "§4.2.1"
+    },
+    {
+     "page": 121,
+     "ref": "§4.2.2–4.2.3"
+    },
+    {
+     "page": 122,
+     "ref": "FAR"
+    },
+    {
+     "page": 123,
+     "ref": "notes"
+    },
+    {
+     "page": 124,
+     "ref": "coverage, setback, green, parking"
+    }
+   ],
+   "requires_tod": true,
+   "quality": null
+  },
+  {
+   "id": "tod_dda_2026",
+   "doc_id": "dda_tod_2026",
+   "category": "tod",
+   "scope": "state:Delhi",
+   "title": "Delhi TOD Policy notified 6 April 2026 (MPD-2021 chapter 20)",
+   "summary": "Same zone and FAR as MPD-2047 (base 400, max 500) but the 65% residential share is defined as units under 100 sq m built-up, and minimum FAR utilisation is 400.",
+   "uses": null,
+   "tables": [
+    {
+     "title": "Clause 20.3.4",
+     "columns": [
+      "Parameter",
+      "Norm"
+     ],
+     "rows": [
+      [
+       "Base FAR",
+       "400, subject to TOD charges"
+      ],
+      [
+       "Maximum FAR",
+       "500; FAR beyond 400 needs additional FAR charges"
+      ],
+      [
+       "Minimum FAR utilisation",
+       "400"
+      ],
+      [
+       "Residential share",
+       "Min 65% of FAR as units under 100 sq m built-up (incl. guest house, studio)"
+      ],
+      [
+       "Neighbourhood commercial and facilities",
+       "Min 10%"
+      ],
+      [
+       "Remaining",
+       "25% for larger units, office, guest house, studio"
+      ],
+      [
+       "Coverage / setbacks / green / parking",
+       "40%; 9-6-6 m or 15-12-12 m; 10% ±2%; 1 ECS per 100 sq m"
+      ]
+     ]
+    }
+   ],
+   "conditions": [
+    "Notified as an amendment to MPD-2021 (S.O. 1743(E), 6 April 2026); MPD-2047 (Aug 2026) carries the policy forward with the carpet-area wording. Which wording governs a given plot should be checked with DDA.",
+    "Not applicable in villages notified under the green belt, besides the exclusions in MPD-2047 (p.2)."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 2,
+     "ref": "20.1–20.2 (Hindi)"
+    },
+    {
+     "page": 3,
+     "ref": "20.3 (Hindi)"
+    },
+    {
+     "page": 9,
+     "ref": "20.3.4 (English)"
+    }
+   ],
+   "requires_tod": true,
+   "quality": null
+  },
+  {
+   "id": "fee_dda_tod",
+   "doc_id": "dda_tod_charges_2026",
+   "category": "fees",
+   "scope": "state:Delhi",
+   "title": "Delhi: TOD charges (regulations of 6 April 2026)",
+   "summary": "TOD charges Rs 10,000 per sq m of FAR area for base FAR 400; additional FAR beyond 400 at 20% of circle rate.",
+   "uses": null,
+   "tables": [
+    {
+     "title": "Clause 3.5: split of the Rs 10,000 per sq m",
+     "columns": [
+      "Agency",
+      "Rs per sq m",
+      "Purpose"
+     ],
+     "rows": [
+      [
+       "MCD",
+       "3,000",
+       "Plan sanction and related charges"
+      ],
+      [
+       "DJB",
+       "3,000",
+       "Water and sewer infrastructure"
+      ],
+      [
+       "Urban Development Fund",
+       "2,500",
+       "City infrastructure works"
+      ],
+      [
+       "DDA",
+       "1,500",
+       "Plan approval"
+      ],
+      [
+       "Total",
+       "10,000",
+       "–"
+      ]
+     ]
+    }
+   ],
+   "conditions": [
+    "Charges are paid for base FAR 400 regardless of utilisation and ring-fenced in a TOD Fund (clauses 2.1, 4.1).",
+    "Additional FAR charges: 20% of the prevailing circle rate for all colonies (clause 5.1)."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 4,
+     "ref": "clauses 2–3"
+    },
+    {
+     "page": 5,
+     "ref": "clause 5"
+    }
+   ],
+   "requires_tod": true,
+   "quality": null
+  },
+  {
+   "id": "tod_mpd_hdc",
+   "doc_id": "dda_mpd2047",
+   "category": "tod",
+   "scope": "state:Delhi",
+   "title": "Delhi: High Density Corridor along UER-II (MPD-2047, ch. 4.3)",
+   "summary": "250 m either side of UER-II in zones K-I, L, N, P-I, P-II: final plot min 4000 sq m after 50% surrender, FAR 400, 20% affordable, 40% coverage.",
+   "uses": null,
+   "tables": [
+    {
+     "title": "§4.3.3 HDC norms",
+     "columns": [
+      "Parameter",
+      "Norm"
+     ],
+     "rows": [
+      [
+       "HDC zone",
+       "250 m either side of the UER-II ROW"
+      ],
+      [
+       "Plot",
+       "Final plot min 4,000 sq m after surrendering 50% of an original plot of min 8,000 sq m; 75% inside the zone; 18 m road"
+      ],
+      [
+       "FAR",
+       "400 for residential, commercial, PSP; 120 for warehousing / logistics nodes"
+      ],
+      [
+       "Affordable share",
+       "20% of FAR as units under 60 sq m carpet"
+      ],
+      [
+       "Coverage",
+       "40% (70% warehousing)"
+      ],
+      [
+       "Setbacks",
+       "9 / 6 / 6 m up to 10,000 sq m; 15 / 12 / 12 m above"
+      ],
+      [
+       "Green",
+       "Min 15%"
+      ],
+      [
+       "Parking",
+       "2 ECS per 100 sq m (1 for warehousing)"
+      ]
+     ]
+    }
+   ],
+   "conditions": [],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 127,
+     "ref": "§4.3.1"
+    },
+    {
+     "page": 128,
+     "ref": "§4.3.2–4.3.3"
+    },
+    {
+     "page": 129,
+     "ref": "FAR"
+    },
+    {
+     "page": 130,
+     "ref": "coverage, setbacks, parking"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "vc_mpd_lp",
+   "doc_id": "dda_mpd2047",
+   "category": "value_capture",
+   "scope": "state:Delhi",
+   "title": "Delhi: land pooling (MPD-2047, ch. 4.1)",
+   "summary": "Zones K-I, L, N, P-II, J (part), P-I: schemes of at least 20 ha, FAR 200 on every plot, land share 60:40 between owners and DDA.",
+   "uses": null,
+   "tables": [
+    {
+     "title": "Table 4.1.1: land distribution at scheme level",
+     "columns": [
+      "Land use",
+      "Owners' share (max 60%)",
+      "DDA share (min 40%)"
+     ],
+     "rows": [
+      [
+       "Gross residential",
+       "53%",
+       "–"
+      ],
+      [
+       "Commercial",
+       "5%",
+       "5%"
+      ],
+      [
+       "PSP",
+       "2%",
+       "–"
+      ],
+      [
+       "Services, recreational, roads, saleable",
+       "–",
+       "35%"
+      ]
+     ]
+    }
+   ],
+   "conditions": [
+    "Models: assembly by owners, town planning schemes, or any other model in the regulations (p.94).",
+    "Minimum scheme 20 ha for assembly by owners; roads of 30 m ROW and above are notified by DDA (p.94).",
+    "Development charges recover the cost of the scheme from owners (p.95)."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 116,
+     "ref": "§4.1.1"
+    },
+    {
+     "page": 117,
+     "ref": "§4.1.2"
+    },
+    {
+     "page": 118,
+     "ref": "§4.1.3, Table 4.1.1"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "vc_mpd_tdr",
+   "doc_id": "dda_mpd2047",
+   "category": "value_capture",
+   "scope": "state:Delhi",
+   "title": "Delhi: TDR and regeneration (MPD-2047)",
+   "summary": "TDR only for heritage conservation, Walled City regeneration and in-situ slum rehabilitation; regeneration of planned areas gets 1.5 times base FAR; unauthorised colony schemes max FAR 350.",
+   "uses": null,
+   "tables": [],
+   "conditions": [
+    "TDR is an enabling provision, awarded as a certificate usable only in DDA-identified receiving areas within Delhi; regulations to follow the plan (§13.3, p.224–225).",
+    "Regeneration of planned areas: maximum FAR 1.5 times the base FAR (§4.5.3, p.140).",
+    "Regeneration schemes in unauthorised colonies: permissible FAR maximum 350, with amenities FAR on top (§4.6.2, p.146)."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 264,
+     "ref": "§13.3"
+    },
+    {
+     "page": 265,
+     "ref": "§13.3"
+    },
+    {
+     "page": 140,
+     "ref": "§4.5.3"
+    },
+    {
+     "page": 146,
+     "ref": "§4.6.2 (p)"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "lu_mpd_mixed",
+   "doc_id": "dda_mpd2047",
+   "category": "landuse",
+   "scope": "state:Delhi",
+   "title": "Delhi: mixed use on residential streets (MPD-2047, ch. 13.4)",
+   "summary": "Commercial activity on notified mixed-use streets (2183) and commercial streets (355) with minimum ROW by colony category; ground floor only on mixed-use streets.",
+   "uses": [
+    "mixed_use",
+    "commercial"
+   ],
+   "tables": [
+    {
+     "title": "Table 13.2: mixed-use streets",
+     "columns": [
+      "Colony type",
+      "Minimum ROW"
+     ],
+     "rows": [
+      [
+       "A, B",
+       "18 m"
+      ],
+      [
+       "C, D",
+       "18 m plotted; 9 m rehabilitation colonies; any road in regularised UCs, resettlement colonies, Walled City, villages"
+      ],
+      [
+       "E–H",
+       "13.5 m plotted; 9 m rehabilitation colonies; any road in Walled City, regularised UCs, villages"
+      ]
+     ]
+    },
+    {
+     "title": "Table 13.3: commercial streets",
+     "columns": [
+      "Colony type",
+      "Minimum ROW"
+     ],
+     "rows": [
+      [
+       "A, B",
+       "No commercial streets"
+      ],
+      [
+       "C–H",
+       "24 m plotted; any road in rehabilitation, regularised UCs, resettlement colonies, Walled City, villages"
+      ]
+     ]
+    }
+   ],
+   "conditions": [
+    "On 30 m and wider roads in any colony, ground-floor commercial activity is allowed on residential plots subject to charges (p.228).",
+    "A plot on a commercial street may use 100% of FAR commercially; on a mixed-use street only the ground floor (p.227–228)."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 267,
+     "ref": "§13.4.6"
+    },
+    {
+     "page": 268,
+     "ref": "Tables 13.2–13.3"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "aff_mpd",
+   "doc_id": "dda_mpd2047",
+   "category": "affordable",
+   "scope": "state:Delhi",
+   "title": "Delhi: EWS and affordable provisions (MPD-2047)",
+   "summary": "Group housing must add 15% FAR as EWS units of 25–30 sq m; ARHC gets FAR 300 with 30–60 sq m units and dormitories; TOD and HDC require 65% / 20% of FAR as small units.",
+   "uses": [
+    "group_housing"
+   ],
+   "tables": [],
+   "conditions": [
+    "Half the EWS units go to community service personnel at market rates, half to DDA-identified beneficiaries; the EWS component is a condition of the occupancy certificate (p.159–160).",
+    "ARHC: minimum 40 units or equivalent beds, licences of 3 months to 3 years, 10% commercial allowed (p.160–161).",
+    "Employer housing of government agencies is exempt from the EWS requirement (p.160)."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 189,
+     "ref": "§7.2.2 (f)"
+    },
+    {
+     "page": 190,
+     "ref": "ARHC"
+    },
+    {
+     "page": 191,
+     "ref": "ARHC"
+    },
+    {
+     "page": 122,
+     "ref": "TOD mix"
+    },
+    {
+     "page": 129,
+     "ref": "HDC 20%"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "og_mpd",
+   "doc_id": "dda_mpd2047",
+   "category": "open_green",
+   "scope": "state:Delhi",
+   "title": "Delhi: open space and greens (MPD-2047)",
+   "summary": "TOD projects keep 10% green and HDC plots 15%; parks and tot lots are provided per Table 5.2 with a 125 sq m minimum tot lot; industrial areas keep a 10 m green buffer along access roads.",
+   "uses": null,
+   "tables": [],
+   "conditions": [
+    "Minimum size of a tot lot at local level is 125 sq m (p.163).",
+    "New industrial areas: 10 m green buffer along peripheral roads and 30% semi-permeable surface in parking areas (p.181).",
+    "Water bodies above 1 ha must be included in landscape plans of industrial layouts (p.181)."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 193,
+     "ref": "§7.2.5"
+    },
+    {
+     "page": 215,
+     "ref": "§9.4"
+    },
+    {
+     "page": 124,
+     "ref": "TOD green"
+    },
+    {
+     "page": 130,
+     "ref": "HDC green"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "env_ubbl",
+   "doc_id": "dda_ubbl2016",
+   "category": "environment",
+   "scope": "state:Delhi",
+   "title": "Delhi: green building provisions (UBBL 2016, ch. 10)",
+   "summary": "Mandatory green provisions on every plot above 105 sq m, scaled by plot size: rainwater harvesting, low-flow fixtures, solar PV and water heating, waste segregation.",
+   "uses": null,
+   "tables": [
+    {
+     "title": "Table 10.1",
+     "columns": [
+      "Plot size",
+      "Required provisions (clause 10.2)"
+     ],
+     "rows": [
+      [
+       "Up to 105 sq m",
+       "Optional solar PV / water heating"
+      ],
+      [
+       "105–500 sq m",
+       "Rainwater harvesting, solar PV and water heating, waste segregation"
+      ],
+      [
+       "500–1000 sq m",
+       "+ waste-water recycling"
+      ],
+      [
+       "1000–3000 sq m",
+       "+ hardscape reduction, HVAC efficiency"
+      ],
+      [
+       "Above 3000 sq m",
+       "All provisions including low-water fixtures, lighting efficiency, organic waste management"
+      ]
+     ]
+    }
+   ],
+   "conditions": [
+    "EV charging infrastructure for 20% of parking capacity with 1.25 power safety factor (clause 10.5, p.102).",
+    "Incentive FAR for rated green buildings is as per the prevailing master plan (clause 10.3)."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 102,
+     "ref": "Table 10.1"
+    },
+    {
+     "page": 103,
+     "ref": "§10.2–10.5"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "fire_ubbl",
+   "doc_id": "dda_ubbl2016",
+   "category": "fire",
+   "scope": "state:Delhi",
+   "title": "Delhi: high-rise and fire provisions (UBBL 2016)",
+   "summary": "Any building of 15 m or more is high rise; open spaces around a high rise must carry a 45-tonne fire engine; chapter 8 and Delhi Fire Service NOC govern.",
+   "uses": null,
+   "tables": [],
+   "conditions": [
+    "High rise: 15 m and above (definition 1.4.60, p.11).",
+    "Exterior open spaces around a high rise are hard-surfaced for a 45-tonne fire engine (7.13.3, p.63); up to 40% of the setback may be sunk if fire tender movement is not hindered (7.13.5, p.64).",
+    "Staircase widths for building types are in Table 8.1 (p.73); change of occupancy needs prior permission from Delhi Fire Services (clause 1.5.2, p.16)."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 11,
+     "ref": "§1.4.60"
+    },
+    {
+     "page": 63,
+     "ref": "§7.13.3"
+    },
+    {
+     "page": 64,
+     "ref": "§7.13.5"
+    },
+    {
+     "page": 73,
+     "ref": "Table 8.1"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "proc_mpd_fees",
+   "doc_id": "dda_mpd2047",
+   "category": "fees",
+   "scope": "state:Delhi",
+   "title": "Delhi: additional FAR, conversion and betterment charges (MPD-2047)",
+   "summary": "Additional FAR charges, conversion charges and betterment levy are payable at rates decided by the Central Government; use conversion of industrial plots and shop-cum-residence plots attracts prescribed charges.",
+   "uses": null,
+   "tables": [],
+   "conditions": [
+    "Levy of additional FAR at rates notified with Central Government approval (p.163, p.167).",
+    "Shop-cum-residence plots above 100–250 sq m exceeding FAR pay penalty charges up to FAR 350 (p.168).",
+    "Data centre conversion pays the difference between allotted and permissible FAR (p.224)."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 193,
+     "ref": "§7.2.5 (vi)"
+    },
+    {
+     "page": 199,
+     "ref": "other controls (b)"
+    },
+    {
+     "page": 200,
+     "ref": "§8.1.3"
+    },
+    {
+     "page": 264,
+     "ref": "§13.2 (iv)"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "far_hbc_plot",
+   "doc_id": "hr_hbc2017",
+   "category": "far",
+   "scope": "state:Haryana",
+   "title": "Haryana: residential plotted (HBC 2017, Code 6.3)",
+   "summary": "Coverage 75% to 66% and FAR 165% to 100% by plot size, height 16.5 m (stilt + 4); up to four dwelling units per plot.",
+   "uses": [
+    "residential_plotted"
+   ],
+   "tables": [
+    {
+     "title": "Code 6.3(3)(i)(a): plotted, areas other than core",
+     "columns": [
+      "Plot area (sq m)",
+      "Max ground coverage",
+      "Basement",
+      "Max FAR",
+      "Max height"
+     ],
+     "rows": [
+      [
+       "Up to 100",
+       "75%",
+       "Single level",
+       "165%",
+       "16.5 m"
+      ],
+      [
+       "100–250",
+       "75%",
+       "Single level",
+       "145%",
+       "16.5 m"
+      ],
+      [
+       "250–350",
+       "66%",
+       "Single level",
+       "130%",
+       "16.5 m"
+      ],
+      [
+       "350–500",
+       "66%",
+       "Single level",
+       "120%",
+       "16.5 m"
+      ],
+      [
+       "500–1000",
+       "66%",
+       "Single level",
+       "100%",
+       "16.5 m"
+      ]
+     ]
+    }
+   ],
+   "conditions": [
+    "One dwelling unit per floor, maximum four per plot (p.40).",
+    "25% of built-up area or 50 sq m may be used for non-nuisance professional consultancy with permission (p.40).",
+    "Stilt parking is mandatory on construction of the 3rd/4th floor in Gurugram-Manesar (hyper potential) and of the 4th floor elsewhere (Code 7.1, p.53)."
+   ],
+   "incentives": [
+    "Additional FAR is allowed on payment of charges approved by Government (note I, p.39)."
+   ],
+   "cites": [
+    {
+     "page": 44,
+     "ref": "Code 6.3(3)(i)(a), as substituted 25.04.2022"
+    },
+    {
+     "page": 45,
+     "ref": "provisos"
+    },
+    {
+     "page": 58,
+     "ref": "Code 7.1(1)"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "far_hbc_gh",
+   "doc_id": "hr_hbc2017",
+   "category": "far",
+   "scope": "state:Haryana",
+   "title": "Haryana: group housing (HBC 2017)",
+   "summary": "Ground coverage 35%, FAR 175%, basement up to four levels, height unrestricted.",
+   "uses": [
+    "group_housing"
+   ],
+   "tables": [
+    {
+     "title": "Code 6.3(3)(i)(b)",
+     "columns": [
+      "Max ground coverage",
+      "Basement",
+      "Max FAR",
+      "Max height"
+     ],
+     "rows": [
+      [
+       "35%",
+       "Up to four levels",
+       "175%",
+       "Unrestricted"
+      ]
+     ]
+    }
+   ],
+   "conditions": [
+    "Group housing in a TOD zone follows Annexure D clause 1 and the TOD policy of 09.02.2016; affordable group housing follows the policy of 19.08.2013 (p.41).",
+    "Parking: minimum 1.5 ECS per dwelling unit plus 5% for EWS flats (Code 7.1(2), p.53)."
+   ],
+   "incentives": [
+    "Additional FAR via TDR certificates (policy of 16.11.2021) and green-building incentives of 3% to 15% (Code 6.5)."
+   ],
+   "cites": [
+    {
+     "page": 45,
+     "ref": "Code 6.3(3)(i)(b)"
+    },
+    {
+     "page": 46,
+     "ref": "notes"
+    },
+    {
+     "page": 58,
+     "ref": "Code 7.1(2)"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "far_hbc_comm",
+   "doc_id": "hr_hbc2017",
+   "category": "far",
+   "scope": "state:Haryana",
+   "title": "Haryana: commercial, institutional and industrial (HBC 2017, Dec 2025 substitution)",
+   "summary": "Commercial colonies, SCO/SCF, hotels and banquet halls: coverage, FAR and height all unrestricted; institutional 35% / 150%; industrial unrestricted; warehouses 60% / 75%.",
+   "uses": [
+    "commercial",
+    "office",
+    "institutional",
+    "industrial",
+    "warehousing"
+   ],
+   "tables": [
+    {
+     "title": "Code 6.3(3)(ii): commercial (substituted 08.12.2025)",
+     "columns": [
+      "Use premise",
+      "Max ground coverage",
+      "Max FAR",
+      "Height"
+     ],
+     "rows": [
+      [
+       "SCO / SCF / SCOF / double-storey shops, booths",
+       "Unrestricted",
+       "Unrestricted",
+       "Unrestricted"
+      ],
+      [
+       "Commercial colony: malls, multiplex, integrated complex, hotels, offices",
+       "Unrestricted",
+       "Unrestricted",
+       "Unrestricted"
+      ],
+      [
+       "Dhabas (1000 sq m to 1 acre)",
+       "40%",
+       "–",
+       "5 m"
+      ],
+      [
+       "Banquet hall; hotels, resorts, motels, guest houses",
+       "Unrestricted",
+       "Unrestricted",
+       "Unrestricted"
+      ],
+      [
+       "Amusement park (15% commercial)",
+       "Unrestricted",
+       "50%",
+       "Unrestricted"
+      ],
+      [
+       "Big box retail",
+       "Unrestricted",
+       "175%",
+       "Unrestricted"
+      ]
+     ]
+    },
+    {
+     "title": "Code 6.3(3)(iii)–(v)",
+     "columns": [
+      "Use premise",
+      "Max ground coverage",
+      "Max FAR",
+      "Height"
+     ],
+     "rows": [
+      [
+       "Institutional and educational, all plot sizes",
+       "35%",
+       "150%",
+       "Unrestricted"
+      ],
+      [
+       "Nursing home and clinic sites",
+       "50%",
+       "150%",
+       "Unrestricted"
+      ],
+      [
+       "Industrial and IT (general, apparel, biotech, IT/ITES, data centre)",
+       "Unrestricted",
+       "Unrestricted",
+       "Unrestricted"
+      ],
+      [
+       "Warehouse other than agricultural produce (9 m setbacks)",
+       "60%",
+       "75%",
+       "–"
+      ],
+      [
+       "Warehouse for agricultural produce (6 m setbacks)",
+       "60%",
+       "75%",
+       "–"
+      ],
+      [
+       "Inland container depot (15 m setbacks)",
+       "60%",
+       "75%",
+       "–"
+      ]
+     ]
+    }
+   ],
+   "conditions": [
+    "Purchasable FAR beyond 175% for commercial, beyond 150% general industry, 250% apparel / biotech / IT, 500% data centre is allowed on payment of charges (p.44–45).",
+    "Hostel component in educational institutes limited to 20% of covered area, residential 10% (p.43).",
+    "Industrial plots may use up to 10% FAR for worker dormitories (p.46).",
+    "Unrestricted height needs NOC from defence / Airports Authority where applicable (p.48)."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 46,
+     "ref": "Code 6.3(3)(ii)"
+    },
+    {
+     "page": 47,
+     "ref": "Code 6.3(3)(ii)"
+    },
+    {
+     "page": 48,
+     "ref": "Code 6.3(3)(iii)–(iv)"
+    },
+    {
+     "page": 49,
+     "ref": "notes c"
+    },
+    {
+     "page": 50,
+     "ref": "notes d–f"
+    },
+    {
+     "page": 51,
+     "ref": "Code 6.3(3)(v)"
+    },
+    {
+     "page": 53,
+     "ref": "general note"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "sb_hbc",
+   "doc_id": "hr_hbc2017",
+   "category": "setbacks_roads",
+   "scope": "state:Haryana",
+   "title": "Haryana: plot setbacks (HBC 2017)",
+   "summary": "Residential plots outside core areas: front 1.0–3.0 m and rear 1.5–3.0 m by plot size; core areas 0.5–4.5 m front.",
+   "uses": null,
+   "tables": [
+    {
+     "title": "Code 6.3(3)(i)(a) VII: areas other than core (m)",
+     "columns": [
+      "Plot area (sq m)",
+      "Min front",
+      "Min rear"
+     ],
+     "rows": [
+      [
+       "Up to 75",
+       "1.0",
+       "1.5"
+      ],
+      [
+       "75–150",
+       "1.5",
+       "2.0"
+      ],
+      [
+       "150–250",
+       "2.0",
+       "2.0"
+      ],
+      [
+       "Above 250",
+       "3.0",
+       "3.0"
+      ]
+     ]
+    },
+    {
+     "title": "Core areas (m)",
+     "columns": [
+      "Plot area (sq m)",
+      "Min front",
+      "Min rear"
+     ],
+     "rows": [
+      [
+       "Up to 60",
+       "0.5",
+       "0.5"
+      ],
+      [
+       "60–150",
+       "1.5",
+       "1.0"
+      ],
+      [
+       "150–225",
+       "2.5",
+       "2.0"
+      ],
+      [
+       "225–450",
+       "3.0",
+       "3.0"
+      ],
+      [
+       "Above 450",
+       "4.5",
+       "4.0"
+      ]
+     ]
+    }
+   ],
+   "conditions": [
+    "Front setbacks may be adjusted to achieve coverage; rear setbacks are fixed (p.38).",
+    "Setbacks of industrial plots developed by HSIIDC / HSVP / licensed colonies on a single side (note g, p.46).",
+    "Other uses follow the zoning plan issued by the competent authority; special zoning for odd-shaped sites (Code 6.4, p.50)."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 44,
+     "ref": "core area setbacks"
+    },
+    {
+     "page": 45,
+     "ref": "VII plot setbacks"
+    },
+    {
+     "page": 51,
+     "ref": "note g"
+    },
+    {
+     "page": 55,
+     "ref": "Code 6.4"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "park_hbc",
+   "doc_id": "hr_hbc2017",
+   "category": "parking",
+   "scope": "state:Haryana",
+   "title": "Haryana: parking norms (HBC 2017, Code 7.1)",
+   "summary": "Group housing 1.5 ECS per unit; commercial 1 ECS per 50 sq m; offices and IT 1 per 75; industry 1 per 300; hospitals 1 per 2 beds.",
+   "uses": null,
+   "tables": [
+    {
+     "title": "Code 7.1",
+     "columns": [
+      "Use",
+      "Parking"
+     ],
+     "rows": [
+      [
+       "Residential plotted",
+       "0.5 to 2 ECS per floor by plot size (12.5 sq m per ECS)"
+      ],
+      [
+       "Group housing",
+       "1.5 ECS per DU + 5% for EWS flats"
+      ],
+      [
+       "Commercial, malls, multiplex, big box retail",
+       "1 ECS per 50 sq m covered"
+      ],
+      [
+       "Offices, cyber / IT parks, government offices",
+       "1 ECS per 75 sq m"
+      ],
+      [
+       "Hospital",
+       "1 ECS per 2 beds + 1 per 4 beds visitors"
+      ],
+      [
+       "Industry",
+       "1 ECS per 300 sq m"
+      ],
+      [
+       "Assembly buildings",
+       "1 ECS per 40 sq m"
+      ],
+      [
+       "Schools",
+       "15% of site area"
+      ],
+      [
+       "College",
+       "1 ECS per 200 sq m"
+      ],
+      [
+       "Hotels and motels",
+       "1 ECS per 75 sq m"
+      ],
+      [
+       "Data centre",
+       "1 ECS per 200 sq m in open area"
+      ]
+     ]
+    }
+   ],
+   "conditions": [
+    "1 ECS = 23 sq m open, 28 sq m stilt, 32 sq m basement (p.55).",
+    "Covered parking in basement, stilt or multi-level is free of FAR; separate parking blocks count in coverage (p.54).",
+    "EV charging: 1 spot per 3 slots non-residential, 1 per 5 residential, free of FAR (p.49)."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 58,
+     "ref": "Code 7.1(1)–(3)"
+    },
+    {
+     "page": 59,
+     "ref": "Code 7.1(4)–(16)"
+    },
+    {
+     "page": 60,
+     "ref": "note"
+    },
+    {
+     "page": 54,
+     "ref": "EV charging"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "env_hbc",
+   "doc_id": "hr_hbc2017",
+   "category": "environment",
+   "scope": "state:Haryana",
+   "title": "Haryana: green building incentives (HBC 2017, Code 6.5)",
+   "summary": "Buildings above 500 sq m adopt green measures; 3% to 15% extra FAR for GRIHA / IGBC / LEED rating or for solar and waste plants, paying only infrastructure development charges.",
+   "uses": null,
+   "tables": [
+    {
+     "title": "Code 6.5(3)–(4)",
+     "columns": [
+      "Measure",
+      "Additional FAR (except plotted residential)"
+     ],
+     "rows": [
+      [
+       "Solar PV covering 15–25% / 26–50% / 51–75% / 76–100% of connected load",
+       "3% / 6% / 9% / 12%"
+      ],
+      [
+       "Solid waste management plant",
+       "3%"
+      ],
+      [
+       "GRIHA 1–5 star",
+       "3% / 6% / 9% / 12% / 15%"
+      ],
+      [
+       "IGBC / LEED silver / gold / platinum",
+       "9% / 12% / 15%"
+      ]
+     ]
+    }
+   ],
+   "conditions": [
+    "Final rating lower than the provisional rating is compounded at ten times EDC (p.52)."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 55,
+     "ref": "Code 6.5"
+    },
+    {
+     "page": 56,
+     "ref": "tables"
+    },
+    {
+     "page": 57,
+     "ref": "procedure"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "tod_hr",
+   "doc_id": "hr_tod_2016",
+   "category": "tod",
+   "scope": "state:Haryana",
+   "title": "Haryana TOD Policy, 9 Feb 2016 (as amended)",
+   "summary": "TOD zone 800 m from the ROW of the MRTS road: intense zone first 500 m (FAR 3.5), transition 500–800 m (FAR 2.5); 40% coverage; density 600 / 430 persons per acre.",
+   "uses": null,
+   "tables": [
+    {
+     "title": "Clause 7: planning parameters",
+     "columns": [
+      "Use",
+      "Zone",
+      "Max coverage",
+      "Max FAR",
+      "Density (ppa)"
+     ],
+     "rows": [
+      [
+       "Multi-storey group housing",
+       "Intense",
+       "40%",
+       "3.5",
+       "600 (+10%)"
+      ],
+      [
+       "Multi-storey group housing",
+       "Transition",
+       "40%",
+       "2.5",
+       "430 (+10%)"
+      ],
+      [
+       "Integrated commercial / office / mixed use",
+       "Intense / Transition",
+       "40%",
+       "3.5 / 2.5",
+       "–"
+      ],
+      [
+       "IT / ITES",
+       "Intense / Transition",
+       "40%",
+       "3.5 / 3.0",
+       "–"
+      ]
+     ]
+    }
+   ],
+   "conditions": [
+    "Mixed use up to 30% residential in commercial zones and 30% commercial in residential / industrial / institutional zones (clause 6, p.232; 2017 amendment p.934).",
+    "Parking for the additional FAR by carpet area: 0.5 ECS up to 100 sq m, 1.0 ECS 100–150, 1.5 ECS above 150; commercial 1 ECS per 50 sq m (clause 8, p.232).",
+    "Existing licences may buy a minimum 0.5 FAR in slabs of 0.25 up to 1.75 (intense) or 0.75 (transition) (clause 9, p.233).",
+    "Corridors listed in the annexure include the Delhi–SNB (now SKK–Gurugram–Bawal) RRTS (amendments of 4 Oct 2021 and 22 Sept 2026) and the Delhi–Panipat–Karnal Namo Bharat corridor (22 Sept 2026), each with a 1.5 km station influence zone on the appended maps."
+   ],
+   "incentives": [
+    "Infrastructure Augmentation Charges: residential Rs 2000, commercial Rs 3000, institutional / IT Rs 500 per sq m, kept in the Infrastructure Development Fund for MRTS (clause 11, p.234)."
+   ],
+   "cites": [
+    {
+     "page": 8,
+     "ref": "clauses 5–8"
+    },
+    {
+     "page": 9,
+     "ref": "clauses 9–10"
+    },
+    {
+     "page": 10,
+     "ref": "clause 11"
+    }
+   ],
+   "requires_tod": true,
+   "quality": null
+  },
+  {
+   "id": "vc_hr_tdr",
+   "doc_id": "hr_tdr_2021",
+   "category": "value_capture",
+   "scope": "state:Haryana",
+   "title": "Haryana TDR Policy, 16 Nov 2021",
+   "summary": "TDR certificates carry FAR 2.0 on the surrendered land and are split into 50 sq m units; receiving sites pay IAC-TDR by potential zone and EDC on the added area.",
+   "uses": null,
+   "tables": [
+    {
+     "title": "IAC-TDR (Rs per sq m of added covered area, by potential zone)",
+     "columns": [
+      "Receiving use",
+      "Hyper",
+      "High-I",
+      "High",
+      "Medium",
+      "Low"
+     ],
+     "rows": [
+      [
+       "Group housing / HDGH / TOD-GH",
+       "1200",
+       "700",
+       "700",
+       "350",
+       "100"
+      ],
+      [
+       "Affordable group housing",
+       "200",
+       "120",
+       "120",
+       "60",
+       "20"
+      ],
+      [
+       "Commercial / TOD commercial",
+       "3500",
+       "2500",
+       "2000",
+       "1000",
+       "250"
+      ],
+      [
+       "Cyber unit / park / city",
+       "2400",
+       "1400",
+       "1400",
+       "700",
+       "200"
+      ],
+      [
+       "NILP group housing",
+       "900",
+       "500",
+       "500",
+       "250",
+       "70"
+      ],
+      [
+       "Industrial",
+       "400",
+       "200",
+       "200",
+       "100",
+       "30"
+      ],
+      [
+       "Institutional / residential plots",
+       "400",
+       "200",
+       "200",
+       "100",
+       "30"
+      ]
+     ]
+    }
+   ],
+   "conditions": [
+    "Minimum surrender 5 acres (2.5 acres for EWS / PSP) approachable from a 4-karam rasta (p.5).",
+    "No licence fee, conversion charges or IDC are charged on the certificate itself (p.6)."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 5,
+     "ref": "clause on certificates"
+    },
+    {
+     "page": 6,
+     "ref": "charges table"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "lu_hr_mlu",
+   "doc_id": "hr_mlu_2026",
+   "category": "landuse",
+   "scope": "state:Haryana",
+   "title": "Haryana Mixed Land Use Policy, 2 April 2026",
+   "summary": "In mixed land use zones of development plans: 70% dominant use + 30% allied use on 24 m service roads; FAR 1.75 at 60% coverage for residential-commercial, 1.5 at 40% with institutional.",
+   "uses": [
+    "mixed_use"
+   ],
+   "tables": [
+    {
+     "title": "Clause III",
+     "columns": [
+      "Dominant + allied use",
+      "Min area",
+      "FAR",
+      "Max coverage"
+     ],
+     "rows": [
+      [
+       "Residential + commercial",
+       "4.00 acres",
+       "1.75",
+       "60%"
+      ],
+      [
+       "Commercial + residential",
+       "2.00 acres",
+       "1.75",
+       "60%"
+      ],
+      [
+       "Institutional + residential",
+       "5.00 acres",
+       "1.5",
+       "40%"
+      ],
+      [
+       "Institutional + commercial",
+       "2.00 acres",
+       "1.5",
+       "40%"
+      ]
+     ]
+    }
+   ],
+   "conditions": [
+    "Industrial use in such zones is frozen at its existing extent (clause II).",
+    "Only on service roads along sector-dividing roads with a 24 m frontage; prospective effect (clause III)."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 1,
+     "ref": "clauses I–II"
+    },
+    {
+     "page": 2,
+     "ref": "clause III"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "aff_hr",
+   "doc_id": "hr_ahp_2013",
+   "category": "affordable",
+   "scope": "state:Haryana",
+   "title": "Haryana Affordable Housing Policy 2013",
+   "summary": "Density 850–900 persons per acre, FAR 225, coverage 50%, 4% commercial at FAR 175, 15% open space; apartments of 28–60 sq m carpet at predefined rates.",
+   "uses": [
+    "group_housing"
+   ],
+   "tables": [
+    {
+     "title": "Clause 4(i)",
+     "columns": [
+      "Parameter",
+      "Norm"
+     ],
+     "rows": [
+      [
+       "Density",
+       "850 ppa min, 900 ppa max (5 persons per flat)"
+      ],
+      [
+       "Max FAR",
+       "225"
+      ],
+      [
+       "Max ground coverage",
+       "50%"
+      ],
+      [
+       "Commercial",
+       "4% of net planned area at FAR 175"
+      ],
+      [
+       "Organised open space",
+       "Min 15% of net planned area"
+      ],
+      [
+       "Carpet area of apartments",
+       "28–60 sq m"
+      ]
+     ]
+    }
+   ],
+   "conditions": [
+    "Aggregate area per development plan: 300 acres in Gurgaon, Faridabad, Panchkula group; 150 acres in Sonipat, Panipat, Karnal, Dharuhera, Bahadurgarh, Sohna; 75 acres elsewhere (p.2)."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 2,
+     "ref": "clause 3"
+    },
+    {
+     "page": 3,
+     "ref": "clause 4"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "lay_hr_ddjay",
+   "doc_id": "hr_ddjay_2016",
+   "category": "layout",
+   "scope": "state:Haryana",
+   "title": "Haryana Deen Dayal Jan Awas Yojana 2016 (plotted colonies)",
+   "summary": "Colonies of 5–15 acres in low and medium potential towns: plots up to 150 sq m, density 240–400 ppa, 65% saleable, 4% commercial, FAR 2.00, 9 m roads, 7.5% open space.",
+   "uses": [
+    "residential_plotted"
+   ],
+   "tables": [
+    {
+     "title": "Clause 4",
+     "columns": [
+      "Parameter",
+      "Norm"
+     ],
+     "rows": [
+      [
+       "Net planned area",
+       "5 to 15 acres"
+      ],
+      [
+       "Max plot",
+       "150 sq m"
+      ],
+      [
+       "Density",
+       "240–400 persons per acre"
+      ],
+      [
+       "Residential and commercial plots",
+       "Max 65% of licensed area"
+      ],
+      [
+       "Commercial",
+       "Max 4%"
+      ],
+      [
+       "FAR on plots up to 150 sq m",
+       "2.00"
+      ],
+      [
+       "Internal roads",
+       "Min 9 m"
+      ],
+      [
+       "Organised open space",
+       "Min 7.5% (one pocket of at least 0.3 acre)"
+      ]
+     ]
+    }
+   ],
+   "conditions": [
+    "Up to 30% of a residential sector (inclusive of the 20% group housing limit) may be licensed under the policy (p.1)."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 1,
+     "ref": "clause 2"
+    },
+    {
+     "page": 3,
+     "ref": "clause 4"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "far_hr_nilp",
+   "doc_id": "hr_nilp_2024",
+   "category": "far",
+   "scope": "state:Haryana",
+   "title": "Haryana NILP 2022 integrated colonies (amendment 19 July 2024)",
+   "summary": "Minimum 10 acres in hyper / high potential towns (5 acres medium / low), density 400 ppa, FAR 1.25 plus 0.25 purchasable development rights.",
+   "uses": [
+    "residential_plotted",
+    "group_housing"
+   ],
+   "tables": [],
+   "conditions": [
+    "PDR charges for the extra 0.25 FAR are double the PDR-policy rates for plots above 500 sq m (p.1)."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 1,
+     "ref": "clause 2.1"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "lu_hr_gmuc",
+   "doc_id": "hr_fdp_gmuc_2031",
+   "category": "landuse",
+   "scope": "authority:DTCP Haryana",
+   "title": "Gurugram-Manesar Urban Complex Development Plan 2031",
+   "summary": "42.50 lakh population on 32,988 ha urbanisable land: residential 16,021 ha, industrial 4,613 ha, commercial 1,616 ha; net residential density 250 persons per hectare.",
+   "uses": null,
+   "tables": [
+    {
+     "title": "Proposed land use 2031 (ha)",
+     "columns": [
+      "Land use",
+      "Area (ha)"
+     ],
+     "rows": [
+      [
+       "Residential",
+       "16,021"
+      ],
+      [
+       "Commercial",
+       "1,616"
+      ],
+      [
+       "Industrial",
+       "4,613 (4,202 after the 13 June 2025 amendment, with a 411 ha Global City mixed-use zone)"
+      ],
+      [
+       "Transport and communication",
+       "4,428"
+      ],
+      [
+       "Public utilities",
+       "608"
+      ],
+      [
+       "Public and semi-public",
+       "2,027"
+      ],
+      [
+       "Open spaces",
+       "2,928"
+      ],
+      [
+       "Special zone",
+       "114"
+      ],
+      [
+       "Defence",
+       "633"
+      ],
+      [
+       "Total",
+       "32,988"
+      ]
+     ]
+    }
+   ],
+   "conditions": [
+    "Minimum road width in a residential colony 12 m; parks at 2.5 sq m per person (p.5).",
+    "Sector-dividing roads of 75 m and 60 m in the new urbanisable area; 200 m commercial belts along selected roads (p.5).",
+    "Industrial colony of 50 acres and above: industrial 51–65%, residential 10%, commercial 4%, public buildings 10%, roads and open space 25% (p.20)."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 4,
+     "ref": "proposed land uses"
+    },
+    {
+     "page": 5,
+     "ref": "residential, commercial, transport"
+    },
+    {
+     "page": 20,
+     "ref": "industrial colony"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "lu_hr_plans",
+   "doc_id": "hr_fdp_sonipat_2031",
+   "category": "landuse",
+   "scope": "state:Haryana",
+   "title": "Haryana NCR development plans: horizons and populations",
+   "summary": "Sonipat-Kundli 2031: 25,06,600; Bahadurgarh 2041: 7.37 lakh; Rewari 2031: 7,04,062; Sohna 2031: 5,600 ha with 30.7% residential and 22.1% industrial.",
+   "uses": null,
+   "tables": [
+    {
+     "title": "Figures read from the loaded plans",
+     "columns": [
+      "Plan",
+      "Horizon",
+      "Population / area",
+      "Source"
+     ],
+     "rows": [
+      [
+       "Sonipat-Kundli FDP",
+       "2031",
+       "25,06,600 persons",
+       "hr_fdp_sonipat_2031 p.29"
+      ],
+      [
+       "Bahadurgarh FDP",
+       "2041",
+       "7.37 lakh; residential 2,356 ha (39.2%), industrial 1,104 ha (18.4%)",
+       "hr_fdp_bahadurgarh_2041 p.25"
+      ],
+      [
+       "Rewari FDP",
+       "2031",
+       "7,04,062 persons",
+       "hr_fdp_rewari_2031 p.28"
+      ],
+      [
+       "Sohna FDP",
+       "2031",
+       "5,600 ha: residential 1,719, industrial 1,236, open 949",
+       "hr_fdp_sohna_2031 p.2"
+      ],
+      [
+       "Faridabad (Regional Plan assignment)",
+       "2021",
+       "25 lakh (±2.5%)",
+       "hr_fdp_fbd_note p.29"
+      ]
+     ]
+    }
+   ],
+   "conditions": [
+    "The other Haryana plans loaded (Panipat, Rohtak, Palwal, Nuh, Pataudi, Jhajjar, Kharkhoda, Ganaur, Karnal, Dharuhera, Farrukhnagar, Hodal, Samalkha, Gohana, Taoru) are indexed for search; their land-use tables have not been transcribed into cards."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 29,
+     "ref": "population projection"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "far_upm_gh",
+   "doc_id": "up_mbr_ida_2026",
+   "category": "far",
+   "scope": "authority:Noida|Greater Noida|YEIDA",
+   "title": "UP Model Building Regulations 2026 (IDAs): group housing",
+   "summary": "Base FAR 3.50 on every road; maximum 7.00 on 12–24 m, 10.50 on 24–45 m, unrestricted on 45 m roads.",
+   "uses": [
+    "group_housing"
+   ],
+   "tables": [
+    {
+     "title": "§5.2.7: group housing",
+     "columns": [
+      "Road width",
+      "Base FAR",
+      "Purchasable",
+      "Premium purchasable",
+      "Max FAR"
+     ],
+     "rows": [
+      [
+       "Below 12 m",
+       "3.50",
+       "–",
+       "–",
+       "3.50"
+      ],
+      [
+       "12 to 24 m",
+       "3.50",
+       "1.75",
+       "1.75",
+       "7.00"
+      ],
+      [
+       "24 to 45 m",
+       "3.50",
+       "3.50",
+       "3.50",
+       "10.50"
+      ],
+      [
+       "45 m and above",
+       "3.50",
+       "3.50",
+       "Unrestricted",
+       "Unrestricted"
+      ]
+     ]
+    }
+   ],
+   "conditions": [
+    "Minimum plot 2000 sq m on a 12 m road; no height limit beyond airport, heritage and statutory restrictions (p.79).",
+    "10% of units each for EWS and LIG are mandatory (free of FAR, with incentive FAR); shelter fee for plots under 4 ha (note 8, p.81).",
+    "Up to 5% of availed FAR for commercial, ground floor only when in the residential building (note 3, p.80).",
+    "15% of prescribed FAR is added for common areas (p.81)."
+   ],
+   "incentives": [
+    "Green-building FAR over and above the maximum as per chapter 10.3."
+   ],
+   "cites": [
+    {
+     "page": 44,
+     "ref": "§3.2.2.3"
+    },
+    {
+     "page": 79,
+     "ref": "§5.2.2–5.2.5"
+    },
+    {
+     "page": 80,
+     "ref": "§5.2.7"
+    },
+    {
+     "page": 81,
+     "ref": "notes 8–11"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "far_upm_ind",
+   "doc_id": "up_mbr_ida_2026",
+   "category": "far",
+   "scope": "authority:Noida|Greater Noida|YEIDA",
+   "title": "UP Model Building Regulations 2026 (IDAs): industrial, warehousing, data centres",
+   "summary": "MSME, flatted factories and data centres base 3.00; other industry and warehousing 2.50; maximum by road width up to unrestricted on 45 m.",
+   "uses": [
+    "industrial",
+    "warehousing"
+   ],
+   "tables": [
+    {
+     "title": "§4.1.5 (p.73)",
+     "columns": [
+      "Use",
+      "Base FAR",
+      "Max FAR 12–24 m",
+      "Max FAR 24–45 m",
+      "45 m and above"
+     ],
+     "rows": [
+      [
+       "MSME units",
+       "3.00",
+       "6.00",
+       "10.50",
+       "UR"
+      ],
+      [
+       "Flatted factories",
+       "3.00",
+       "6.00",
+       "10.50",
+       "UR"
+      ],
+      [
+       "Other industries (non-MSME)",
+       "2.50",
+       "5.00",
+       "8.75",
+       "UR"
+      ],
+      [
+       "Data centres",
+       "3.00",
+       "6.00",
+       "10.50",
+       "UR"
+      ],
+      [
+       "Warehousing and logistics",
+       "2.50",
+       "5.00",
+       "8.75",
+       "UR"
+      ]
+     ]
+    }
+   ],
+   "conditions": [
+    "Worker hostels and dormitories on industrial plots up to 30% of FAR (p.73).",
+    "Data centres: 40% of FAR added for common areas, parking 5% of FAR, DG stacking free of FAR, 3.6 m boundary wall (p.74).",
+    "Cold storage FAR 1.20 on 18 m roads; LPG godown 25% coverage, FAR 0.30; petrol station 10% coverage, FAR 0.50 (p.44)."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 43,
+     "ref": "§3.2.2.1"
+    },
+    {
+     "page": 44,
+     "ref": "§3.2.2.4 items 7–11"
+    },
+    {
+     "page": 73,
+     "ref": "§4.1.5"
+    },
+    {
+     "page": 74,
+     "ref": "§4.1.9"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "far_upm_comm",
+   "doc_id": "up_mbr_ida_2026",
+   "category": "far",
+   "scope": "authority:Noida|Greater Noida|YEIDA",
+   "title": "UP Model Building Regulations 2026 (IDAs): commercial, office, institutional",
+   "summary": "Shopping centres base 2.00; sub-district centres and hotels 3.00 (4.00 on 60 m roads); offices and service apartments 2.50; hospitals over 50 beds 2.75.",
+   "uses": [
+    "commercial",
+    "office",
+    "institutional"
+   ],
+   "tables": [
+    {
+     "title": "§3.2.2.4: commercial (base FAR; maximum rises by road width to unrestricted)",
+     "columns": [
+      "Use",
+      "Base FAR",
+      "Max FAR slabs"
+     ],
+     "rows": [
+      [
+       "Convenience / sector shopping centre",
+       "2.00",
+       "4.00 / 7.00 / UR"
+      ],
+      [
+       "Sub-district centre, commercial along master plan roads",
+       "3.00 (4.00 on 60 m)",
+       "6.00 / 10.50 / UR"
+      ],
+      [
+       "Hotels",
+       "3.00",
+       "6.00 / 10.50 / UR"
+      ],
+      [
+       "Multiplex",
+       "2.50",
+       "5.00 / 8.75 / UR"
+      ],
+      [
+       "Service apartment",
+       "2.50",
+       "5.00 / 8.75 / UR"
+      ],
+      [
+       "Office buildings incl. IT/ITES",
+       "2.50",
+       "5.00 / 8.75 / UR"
+      ],
+      [
+       "Wholesale business",
+       "1.50",
+       "3.00 / 5.25 / UR"
+      ],
+      [
+       "Other commercial",
+       "2.00",
+       "4.00 / 7.00 / UR"
+      ]
+     ]
+    },
+    {
+     "title": "§3.2.2.5–3.2.2.7: community facilities",
+     "columns": [
+      "Use",
+      "Base FAR",
+      "Max FAR slabs"
+     ],
+     "rows": [
+      [
+       "Non-bedded medical establishments",
+       "1.50",
+       "3.00 / 5.25 / UR"
+      ],
+      [
+       "Nursing homes, hospitals up to 50 beds",
+       "2.00",
+       "4.00 / 7.00 / UR"
+      ],
+      [
+       "Hospital over 50 beds, nursing / medical college",
+       "2.75",
+       "5.50 / 9.63 / UR"
+      ],
+      [
+       "Nursery / primary schools",
+       "1.50",
+       "3.00 / 5.25"
+      ],
+      [
+       "Secondary schools, colleges, universities",
+       "2.50",
+       "5.00 / 8.75 / UR"
+      ],
+      [
+       "Marriage hall, religious building",
+       "2.50",
+       "5.00 / 8.75 / UR"
+      ],
+      [
+       "Auditorium / convention centre",
+       "3.00",
+       "6.00 / 10.50 / UR"
+      ],
+      [
+       "Other institutional / PSP",
+       "2.00",
+       "4.00 / 7.00 / UR"
+      ]
+     ]
+    }
+   ],
+   "conditions": [
+    "Ground coverage for all these uses is whatever remains after setbacks (p.44–46).",
+    "The road-width labels of the slabs are only partly legible in the extracted text; the slab pattern is the same as the state byelaws (<12, 12–24, 24–45, 45 m). Verify on p.44–46 before quoting."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 44,
+     "ref": "§3.2.2.4"
+    },
+    {
+     "page": 45,
+     "ref": "§3.2.2.4–3.2.2.5"
+    },
+    {
+     "page": 46,
+     "ref": "§3.2.2.6–3.2.2.7"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "far_upm_plot",
+   "doc_id": "up_mbr_ida_2026",
+   "category": "far",
+   "scope": "authority:Noida|Greater Noida|YEIDA",
+   "title": "UP Model Building Regulations 2026 (IDAs): residential plotted",
+   "summary": "Base FAR 2.0 below 150 sq m falling to 1.25 above 1200 sq m; maximum 2.25 to 2.50; telescopic calculation across slabs.",
+   "uses": [
+    "residential_plotted"
+   ],
+   "tables": [
+    {
+     "title": "§5.1.6",
+     "columns": [
+      "Plot area (sq m)",
+      "Base FAR",
+      "Max FAR"
+     ],
+     "rows": [
+      [
+       "35 to <150",
+       "2.00",
+       "2.25"
+      ],
+      [
+       "150 to <300",
+       "1.80",
+       "2.50"
+      ],
+      [
+       "300 to <500",
+       "1.75",
+       "2.50"
+      ],
+      [
+       "500 to <1200",
+       "1.50",
+       "2.50"
+      ],
+      [
+       "1200 and above",
+       "1.25",
+       "2.50"
+      ]
+     ]
+    }
+   ],
+   "conditions": [
+    "Two dwelling units up to 100 sq m, three up to 500 sq m, four above; 4.5 persons per unit for density (p.79).",
+    "Stilt parking free of FAR up to 2.4 m on plots above 112 sq m (p.79).",
+    "Professional activity on one floor up to 25% of FAR with intimation to the CEO (p.79)."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 43,
+     "ref": "§3.2.2.2 and telescopic example"
+    },
+    {
+     "page": 78,
+     "ref": "§5.1.6"
+    },
+    {
+     "page": 79,
+     "ref": "§5.1.10"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "park_upm",
+   "doc_id": "up_mbr_ida_2026",
+   "category": "parking",
+   "scope": "authority:Noida|Greater Noida|YEIDA",
+   "title": "UP Model Building Regulations 2026 (IDAs): parking",
+   "summary": "Industry 1 ECS per 150 sq m; group housing 1–1.5 ECS per unit by size; shopping 1 per 50 sq m; offices 2 per 100 sq m; data centres 5% of FAR.",
+   "uses": null,
+   "tables": [
+    {
+     "title": "§3.3.4.3",
+     "columns": [
+      "Use",
+      "Parking"
+     ],
+     "rows": [
+      [
+       "Flatted factories, MSME, other industry",
+       "1 ECS per 150 sq m FAR (+ 2-wheeler 1 per 50 sq m; loading bays)"
+      ],
+      [
+       "Data centres",
+       "5% of proposed FAR"
+      ],
+      [
+       "Plotted / group housing DU 50–100 sq m",
+       "1.00 ECS per DU"
+      ],
+      [
+       "DU 100–150 sq m",
+       "1.25 ECS per DU"
+      ],
+      [
+       "DU above 150 sq m",
+       "1.50 ECS per DU"
+      ],
+      [
+       "EWS / LIG units",
+       "2.0 / 4.0 sq m per DU"
+      ],
+      [
+       "Shopping centres, sub-district centres",
+       "1 ECS per 50 sq m"
+      ],
+      [
+       "Hotels / service apartments",
+       "1.25 per 100 sq m"
+      ],
+      [
+       "Offices incl. IT/ITES",
+       "2.0 per 100 sq m (metros)"
+      ],
+      [
+       "Freight complex, cold storage",
+       "2.0 per 100 sq m"
+      ],
+      [
+       "Hospitals, schools",
+       "1.5 / 1 per 125 sq m + ambulance / bus bays"
+      ]
+     ]
+    }
+   ],
+   "conditions": [
+    "Additional 10% visitor parking in group housing (note 1, p.63).",
+    "50% of setbacks may be used for parking keeping 6 m clear for fire tenders (p.65)."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 63,
+     "ref": "§3.3.4.3 (1)–(2)"
+    },
+    {
+     "page": 64,
+     "ref": "(3)–(4)"
+    },
+    {
+     "page": 65,
+     "ref": "(5), §3.3.4.7"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "lu_upm_mixed",
+   "doc_id": "up_mbr_ida_2026",
+   "category": "landuse",
+   "scope": "authority:Noida|Greater Noida|YEIDA",
+   "title": "UP Model Building Regulations 2026 (IDAs): mixed use and TOD",
+   "summary": "Mixed use allowed in master-plan mixed zones, mixed plots in layouts and along 30 m and wider roads; a separate TOD policy for industrial authorities is to be notified by IIDD.",
+   "uses": [
+    "mixed_use"
+   ],
+   "tables": [],
+   "conditions": [
+    "Along 30 m roads the base FAR of the principal use applies with its purchasable conditions (note 3, p.111).",
+    "TOD: a policy for industrial areas is to be notified in line with the National TOD Policy 2017 (§9.2.1, p.111)."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 110,
+     "ref": "§9.1.2–9.1.3"
+    },
+    {
+     "page": 111,
+     "ref": "§9.2.1"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "far_noida_br",
+   "doc_id": "noida_br",
+   "category": "far",
+   "scope": "authority:Noida",
+   "title": "Noida Building Regulations (2010 series): coverage and FAR",
+   "summary": "Group housing 35% / FAR 2.75; industry 60% / 1.5 to 1.0 by plot size; commercial 40% / 2.0 to 30% / 4.0 on 60 m roads; institutions 35% / 1.5; hospitals 30% / 2.75.",
+   "uses": [
+    "group_housing",
+    "industrial",
+    "commercial",
+    "institutional",
+    "warehousing"
+   ],
+   "tables": [
+    {
+     "title": "Regulations 24.2–24.3",
+     "columns": [
+      "Use premise",
+      "Max ground coverage",
+      "Max FAR",
+      "Height"
+     ],
+     "rows": [
+      [
+       "Group housing (min 2000 sq m)",
+       "35% up to 40,000 sq m; 40% above",
+       "2.75",
+       "–"
+      ],
+      [
+       "Industrial up to 1000 sq m",
+       "60%",
+       "1.50",
+       "18 m"
+      ],
+      [
+       "Industrial 1000–12,000 sq m",
+       "60%",
+       "1.30",
+       "24 m"
+      ],
+      [
+       "Industrial above 12,000 sq m",
+       "55%",
+       "1.00",
+       "No limit"
+      ],
+      [
+       "Flatted factories",
+       "35%",
+       "1.40",
+       "24 m"
+      ]
+     ]
+    },
+    {
+     "title": "Regulations 24.4–24.5",
+     "columns": [
+      "Use premise",
+      "Max ground coverage",
+      "Max FAR",
+      "Height"
+     ],
+     "rows": [
+      [
+       "Convenience / sector shopping",
+       "40%",
+       "2.00",
+       "24 m"
+      ],
+      [
+       "Sub-district centre, commercial on roads up to 60 m",
+       "30%",
+       "3.00",
+       "No limit"
+      ],
+      [
+       "Commercial on roads wider than 60 m",
+       "30%",
+       "4.00",
+       "No limit"
+      ],
+      [
+       "Hotel",
+       "30%",
+       "3.00",
+       "No limit"
+      ],
+      [
+       "Warehousing / godowns",
+       "60%",
+       "1.50",
+       "No limit"
+      ],
+      [
+       "Higher educational institutions",
+       "35%",
+       "1.50",
+       "No limit"
+      ],
+      [
+       "Hospital, nursing home",
+       "30%",
+       "2.75",
+       "No limit"
+      ],
+      [
+       "Government and corporate offices; IT / ITES",
+       "30%",
+       "2.00",
+       "No limit"
+      ]
+     ]
+    }
+   ],
+   "conditions": [
+    "Purchasable FAR on 24 m roads (18 m for institutional and industrial), charged as land fraction × sector rate × factor: group housing 0.40, commercial 0.60, institutional and industrial 0.30 (regulation 28, p.58–59).",
+    "The UP Model Building Regulations 2026 for industrial development authorities (card above) now set higher base FARs; the Noida regulations are kept for allotments made under them."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 19,
+     "ref": "24.2"
+    },
+    {
+     "page": 24,
+     "ref": "24.3"
+    },
+    {
+     "page": 28,
+     "ref": "24.4"
+    },
+    {
+     "page": 32,
+     "ref": "24.5"
+    },
+    {
+     "page": 33,
+     "ref": "24.5"
+    },
+    {
+     "page": 58,
+     "ref": "28.1"
+    },
+    {
+     "page": 59,
+     "ref": "28.3"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "sb_noida_br",
+   "doc_id": "noida_br",
+   "category": "setbacks_roads",
+   "scope": "authority:Noida",
+   "title": "Noida Building Regulations: setbacks and residential plots",
+   "summary": "Residential plots: coverage 75% to 60%, FAR 1.8 (1.5 above 500 sq m), height 15 m; other plots from 3 / 1.5 m up to 16 / 12 m above 40,000 sq m.",
+   "uses": [
+    "residential_plotted"
+   ],
+   "tables": [
+    {
+     "title": "Table 1: residential plots",
+     "columns": [
+      "Plot (sq m)",
+      "Coverage",
+      "Front",
+      "Rear",
+      "Side",
+      "Max FAR"
+     ],
+     "rows": [
+      [
+       "Up to 50",
+       "75%",
+       "1.5",
+       "1.5",
+       "–",
+       "1.8"
+      ],
+      [
+       "51–75",
+       "75%",
+       "1.5",
+       "2.0",
+       "–",
+       "1.8"
+      ],
+      [
+       "76–120",
+       "75%",
+       "2.0",
+       "2.4",
+       "–",
+       "1.8"
+      ],
+      [
+       "121–200",
+       "75%",
+       "3.0",
+       "2.4",
+       "–",
+       "1.8"
+      ],
+      [
+       "201–300",
+       "75%",
+       "3.5",
+       "3.0",
+       "–",
+       "1.8"
+      ],
+      [
+       "301–400",
+       "65%",
+       "4.0",
+       "3.0",
+       "3.0",
+       "1.8"
+      ],
+      [
+       "401–500",
+       "65%",
+       "4.5",
+       "3.5",
+       "3.0",
+       "1.8"
+      ],
+      [
+       "501–750",
+       "60%",
+       "5.0",
+       "3.5",
+       "3.0",
+       "1.5"
+      ]
+     ]
+    },
+    {
+     "title": "Table 2: other plots (front / rear / side 1 / side 2, m)",
+     "columns": [
+      "Plot (sq m)",
+      "Front",
+      "Rear",
+      "Side 1",
+      "Side 2"
+     ],
+     "rows": [
+      [
+       "Up to 150",
+       "3.0",
+       "1.5",
+       "0",
+       "0"
+      ],
+      [
+       "151–300",
+       "3.0",
+       "3.0",
+       "0",
+       "0"
+      ],
+      [
+       "301–500",
+       "4.5",
+       "3.0",
+       "3.0",
+       "0"
+      ],
+      [
+       "501–2000",
+       "6.0",
+       "3.0",
+       "3.0",
+       "3.0"
+      ],
+      [
+       "2001–6000",
+       "7.5",
+       "6.0",
+       "4.5",
+       "4.5"
+      ],
+      [
+       "6001–12,000",
+       "9.0",
+       "6.0",
+       "6.0",
+       "6.0"
+      ],
+      [
+       "12,001–20,000",
+       "12.0",
+       "7.5",
+       "7.5",
+       "7.5"
+      ],
+      [
+       "20,001–40,000",
+       "15.0",
+       "9.0",
+       "9.0",
+       "9.0"
+      ],
+      [
+       "Above 40,000",
+       "16.0",
+       "12.0",
+       "12.0",
+       "12.0"
+      ]
+     ]
+    }
+   ],
+   "conditions": [
+    "Maximum residential plot height 15 m (p.63).",
+    "Blocks 6 m apart up to 18 m height, plus 1 m per 3 m of height up to 16 m (p.22)."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 63,
+     "ref": "Table 1"
+    },
+    {
+     "page": 64,
+     "ref": "Table 2"
+    },
+    {
+     "page": 22,
+     "ref": "24.2 (6)"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "park_noida_br",
+   "doc_id": "noida_br",
+   "category": "parking",
+   "scope": "authority:Noida",
+   "title": "Noida Building Regulations: parking (Table 5)",
+   "summary": "Group housing 1 ECS per 80 sq m FAR; commercial 1 per 30; industrial and storage 1 per 100; offices and IT 1 per 50; medical 1 per 65.",
+   "uses": null,
+   "tables": [
+    {
+     "title": "Table 5",
+     "columns": [
+      "Use",
+      "Parking"
+     ],
+     "rows": [
+      [
+       "Group housing",
+       "1 ECS per 80 sq m FAR"
+      ],
+      [
+       "Residential plots 112 sq m and above",
+       "1 per 150 sq m FAR"
+      ],
+      [
+       "Educational",
+       "1 per 100 sq m"
+      ],
+      [
+       "IT / ITES, offices, institutions",
+       "1 per 50 sq m"
+      ],
+      [
+       "Medical",
+       "1 per 65 sq m + 1 ambulance per 375 sq m"
+      ],
+      [
+       "Commercial",
+       "1 per 30 sq m"
+      ],
+      [
+       "Industrial, storage, religious, utilities",
+       "1 per 100 sq m"
+      ],
+      [
+       "Multiplex / auditorium",
+       "1 per 15 seats"
+      ],
+      [
+       "Recreational",
+       "1 per 50 sq m"
+      ]
+     ]
+    }
+   ],
+   "conditions": [
+    "1 ECS = 13.75 sq m; 30 sq m per ECS in basement / stilt / podium and 20 sq m on surface (p.68).",
+    "Podium parking up to two floors on plots of 10,000 sq m on 18 m roads with 7.5 m setback (p.61)."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 67,
+     "ref": "Table 5"
+    },
+    {
+     "page": 68,
+     "ref": "notes"
+    },
+    {
+     "page": 61,
+     "ref": "podium"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "far_yeida_br",
+   "doc_id": "yeida_br2010",
+   "category": "far",
+   "scope": "authority:YEIDA",
+   "title": "YEIDA Building Regulations 2010: coverage and FAR",
+   "summary": "Group housing 35% / FAR 3.00 with no height limit; industrial 60% / 1.5–1.0; commercial 40% / 2.0 to 30% / 4.0; warehousing 60% / 1.5.",
+   "uses": [
+    "group_housing",
+    "industrial",
+    "commercial",
+    "warehousing"
+   ],
+   "tables": [
+    {
+     "title": "Regulations 24.2–24.4",
+     "columns": [
+      "Use premise",
+      "Max ground coverage",
+      "Max FAR",
+      "Height"
+     ],
+     "rows": [
+      [
+       "Group housing (min 2000 sq m)",
+       "35% (40% above 40,000 sq m)",
+       "3.00",
+       "No limit (AAI clearance above 30 m)"
+      ],
+      [
+       "Industrial up to 1000 sq m",
+       "60%",
+       "1.50",
+       "18 m"
+      ],
+      [
+       "Industrial 1000–12,000 sq m",
+       "60%",
+       "1.30",
+       "24 m"
+      ],
+      [
+       "Industrial above 12,000 sq m",
+       "55%",
+       "1.00",
+       "No limit"
+      ],
+      [
+       "Flatted factories",
+       "35%",
+       "1.40",
+       "24 m"
+      ],
+      [
+       "Convenience / sector shopping",
+       "40%",
+       "2.00",
+       "24 m"
+      ],
+      [
+       "Sub-district centre, commercial along master plan roads",
+       "30%",
+       "4.00",
+       "No limit"
+      ],
+      [
+       "Hotel",
+       "30%",
+       "3.00",
+       "No limit"
+      ],
+      [
+       "Warehousing / godowns",
+       "60%",
+       "1.50",
+       "No limit"
+      ]
+     ]
+    }
+   ],
+   "conditions": [
+    "The UP Model Building Regulations 2026 for industrial development authorities now apply to YEIDA; these figures are kept for allotments under the 2010 regulations."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 21,
+     "ref": "24.2"
+    },
+    {
+     "page": 26,
+     "ref": "24.3"
+    },
+    {
+     "page": 30,
+     "ref": "24.4"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "lu_noida_mp",
+   "doc_id": "noida_mp2031_report",
+   "category": "landuse",
+   "scope": "authority:Noida",
+   "title": "Noida Master Plan 2031",
+   "summary": "Noida is planned for 25 lakh people on about 15,280 ha urbanisable area, an overall density of about 164 persons per hectare.",
+   "uses": null,
+   "tables": [],
+   "conditions": [
+    "Population built up from committed residential properties, SEZ (1650 pph on 100 ha) and village abadi (400 pph on 1231 ha) (Table 1.10, p.35–36).",
+    "Noida's NCR Regional Plan 2021 assignment was 12 lakh as a Central NCR town (p.3)."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 3,
+     "ref": "§1.1.3"
+    },
+    {
+     "page": 35,
+     "ref": "Table 1.10"
+    },
+    {
+     "page": 36,
+     "ref": "§5.2"
+    },
+    {
+     "page": 38,
+     "ref": "density"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "lu_gnida_mp",
+   "doc_id": "gnida_mp2041_draft",
+   "category": "landuse",
+   "scope": "authority:Greater Noida",
+   "title": "Greater Noida Draft Master Plan 2041",
+   "summary": "40 lakh population at 75 persons per hectare on 53,350 ha urbanisable area out of a 71,327.63 ha planning area; industrial 25.4%, residential 17.4%, green 16.0%.",
+   "uses": null,
+   "tables": [
+    {
+     "title": "Table 10-1: proposed land use 2041 (share of developed area)",
+     "columns": [
+      "Land use",
+      "Share"
+     ],
+     "rows": [
+      [
+       "Residential",
+       "17.4%"
+      ],
+      [
+       "Abadi",
+       "7.0%"
+      ],
+      [
+       "Commercial",
+       "4.8%"
+      ],
+      [
+       "Mixed use – hospitality",
+       "1.4%"
+      ],
+      [
+       "Industrial",
+       "25.4%"
+      ],
+      [
+       "Mixed use – industry",
+       "1.3%"
+      ],
+      [
+       "Green and waterfront",
+       "16.0%"
+      ],
+      [
+       "Institutional green",
+       "2.5%"
+      ],
+      [
+       "Institutional",
+       "10.4%"
+      ],
+      [
+       "Transportation",
+       "13.2%"
+      ],
+      [
+       "Others incl. IITGNL",
+       "0.6%"
+      ]
+     ]
+    }
+   ],
+   "conditions": [
+    "Population alternatives considered: 33.6 lakh by work-force method; 40 lakh adopted (p.24–25, p.54)."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 25,
+     "ref": "population"
+    },
+    {
+     "page": 54,
+     "ref": "§10.1, Table 10-1"
+    },
+    {
+     "page": 55,
+     "ref": "Table 10-1"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "lu_yeida_mp",
+   "doc_id": "yeida_mp2041_ph1",
+   "category": "landuse",
+   "scope": "authority:YEIDA",
+   "title": "YEIDA Master Plan 2041 (Phase 1)",
+   "summary": "37.09 lakh population by 2041 on 37,539 ha urbanisable area, driven by 19.07 lakh projected jobs including the airport; the 2031 plan had assumed 35 lakh.",
+   "uses": null,
+   "tables": [],
+   "conditions": [
+    "Employment-based estimate of 52.99 lakh at 36% work participation was moderated to 37.09 lakh (p.60–61).",
+    "Phase 1 keeps both group housing and plotted development with sector-wise densities (p.61)."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 22,
+     "ref": "Master Plan 2031 figures"
+    },
+    {
+     "page": 59,
+     "ref": "§9.1"
+    },
+    {
+     "page": 60,
+     "ref": "§9.2"
+    },
+    {
+     "page": 61,
+     "ref": "land use and density"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "far_bida",
+   "doc_id": "bida_bbl_2021",
+   "category": "far",
+   "scope": "authority:BIDA",
+   "title": "BIDA Model Building Bye-Laws 2021: standard BAR and heights",
+   "summary": "Standard built-up area ratio (BAR) 2.00 for residential, commercial and institutional plots; 3.0 for medical institutions; plots above 2500 sq m 40% coverage, 9 m setbacks and height 1.5 × road width + front setback on 18 m roads.",
+   "uses": [
+    "residential_plotted",
+    "commercial",
+    "institutional"
+   ],
+   "tables": [
+    {
+     "title": "Table 1 (selected rows)",
+     "columns": [
+      "Plot area (sq m)",
+      "Max coverage",
+      "Setbacks (side / side / rear, m)",
+      "Max height on 9 / 12 / 18 m roads",
+      "Standard BAR"
+     ],
+     "rows": [
+      [
+       "Up to 90",
+       "Within setbacks",
+       "–",
+       "9 / 12 / 15 m (G+2 / G+2 / G+3)",
+       "As achieved"
+      ],
+      [
+       "90–162",
+       "Within setbacks",
+       "– / – / 1.5",
+       "9 / 12 / 15 m",
+       "2.00"
+      ],
+      [
+       "162–225",
+       "Within setbacks",
+       "– / – / 2.0",
+       "9 / 15 / 18 m",
+       "2.00"
+      ],
+      [
+       "225–350",
+       "Within setbacks",
+       "3.0 / – / 3.0",
+       "12 / 15 / 18 m",
+       "2.00"
+      ],
+      [
+       "500–750",
+       "Within setbacks",
+       "3.0 / 3.0 / 3.0",
+       "12 / 15 / 18 m",
+       "2.00"
+      ],
+      [
+       "750–1500",
+       "Within setbacks",
+       "4.5 / 4.5 / 4.5",
+       "15 / 18 m / 1.5 × road + front setback",
+       "2.00"
+      ],
+      [
+       "1500–2500",
+       "Within setbacks",
+       "6.0 / 6.0 / 6.0",
+       "6 / 18 m / 1.5 × road + front setback",
+       "2.00"
+      ],
+      [
+       "Above 2500",
+       "40%",
+       "9.0 / 9.0 / 9.0",
+       "15 / 18 m / 1.5 × road + front setback",
+       "2.00"
+      ],
+      [
+       "Farm house",
+       "10% or 500 sq m",
+       "9.0 / 9.0 / 9.0",
+       "G+1 (10 m)",
+       "As achieved"
+      ],
+      [
+       "Motel, resort",
+       "20%",
+       "9.0 / 9.0 / 9.0",
+       "15 m",
+       "0.75"
+      ],
+      [
+       "Petrol pump",
+       "20%",
+       "3.0 / 3.0 / 3.0",
+       "7 m",
+       "0.25"
+      ]
+     ]
+    }
+   ],
+   "conditions": [
+    "Road widths are classed as 9, 12 or 18 m and above (p.33).",
+    "Commercial plots of 2500–10,000 sq m: full coverage within setbacks up to G+2 (10 m), then 50%; above 10,000 sq m 50% (p.32).",
+    "Multiple dwelling units: 4 to 12 units by plot size on 12 m roads with mandatory stilt parking (p.34).",
+    "Document is in Hindi; figures were read from the gazette text."
+   ],
+   "incentives": [
+    "Green buildings get 0.15 (platinum), 0.10 (gold) or 0.075 (silver) BAR free of betterment levy (clause 11.6, p.64)."
+   ],
+   "cites": [
+    {
+     "page": 30,
+     "ref": "Table 1"
+    },
+    {
+     "page": 31,
+     "ref": "Table 1"
+    },
+    {
+     "page": 32,
+     "ref": "notes"
+    },
+    {
+     "page": 33,
+     "ref": "road classes"
+    },
+    {
+     "page": 34,
+     "ref": "multiple dwelling units"
+    },
+    {
+     "page": 64,
+     "ref": "clause 11.6"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "lu_bkt",
+   "doc_id": "bida_bkt_mp",
+   "category": "landuse",
+   "scope": "authority:BIDA",
+   "title": "Greater Bhiwadi (BKT) Master Plan 2031",
+   "summary": "Planned as a regional centre for a design population of 15 lakh by 2031, above the 3–10 lakh range the Regional Plan assigns to regional centres.",
+   "uses": null,
+   "tables": [],
+   "conditions": [
+    "Six-tier settlement hierarchy of the Regional Plan 2021 reproduced: metro centre 10 lakh+, regional centre 3–10 lakh, sub-regional 0.5–3 lakh (Table 1.1, p.20).",
+    "Chapter 9 gives facility matrices for 15 lakh at city level, 1 lakh at community level and 15,000 at sector level (p.13)."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 20,
+     "ref": "§1.4, Table 1.1"
+    },
+    {
+     "page": 96,
+     "ref": "population 2031"
+    },
+    {
+     "page": 13,
+     "ref": "contents"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "lay_rj_township",
+   "doc_id": "rj_township_2024",
+   "category": "layout",
+   "scope": "state:Rajasthan",
+   "title": "Rajasthan Township Policy 2024",
+   "summary": "Township schemes on private land with roads vested in the local authority; coverage, BAR, height and parking follow the building regulations; EWS/LIG housing mandatory per government policy.",
+   "uses": null,
+   "tables": [],
+   "conditions": [
+    "Phased development provisions are to follow a study of other states (p.22).",
+    "Parameters like ground coverage, BAR and height are deferred to the building regulations (clause (vi), p.36)."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 22,
+     "ref": "phasing"
+    },
+    {
+     "page": 36,
+     "ref": "clauses (v)–(vii)"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "lu_rp2021_zones",
+   "doc_id": "ncrpb_rp2021_ch03",
+   "category": "landuse",
+   "scope": "ncr",
+   "title": "Regional Plan 2021: four policy zones",
+   "summary": "NCT Delhi (1,483 sq km), Central NCR (about 2,000 sq km outside Delhi), Highway Corridor Zone (about 300 sq km, 500 m either side of NH 1, 2, 8, 10, 24, 58, 91) and Rest of NCR (about 29,795 sq km).",
+   "uses": null,
+   "tables": [
+    {
+     "title": "§3.2",
+     "columns": [
+      "Zone",
+      "Extent",
+      "Policy"
+     ],
+     "rows": [
+      [
+       "NCT-Delhi",
+       "1,483 sq km",
+       "No new major economic activities; redevelopment within land and water limits"
+      ],
+      [
+       "Central NCR",
+       "~2,000 sq km: Ghaziabad-Loni, Noida, Gurgaon-Manesar, Faridabad-Ballabgarh, Bahadurgarh, Sonepat-Kundli",
+       "Compete with Delhi for jobs, transport, housing"
+      ],
+      [
+       "Highway Corridor Zone",
+       "~300 sq km, min 500 m incl. green buffer either side of ROW",
+       "Planned development outside controlled areas; land use decided by States"
+      ],
+      [
+       "Rest of NCR",
+       "~29,795 sq km",
+       "Accelerated development of metro and regional centres"
+      ]
+     ]
+    }
+   ],
+   "conditions": [],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 4,
+     "ref": "§3.2.1"
+    },
+    {
+     "page": 8,
+     "ref": "§3.2.2–3.2.4"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "og_rp2021_buffers",
+   "doc_id": "ncrpb_rp2021_ch17",
+   "category": "open_green",
+   "scope": "ncr",
+   "title": "Regional Plan 2021: green buffers along transport networks (Table 17.11)",
+   "summary": "Minimum green buffer either side of the ROW: expressways and bypasses 100 m, national highways 60 m, state highways 30 m, railway lines 30 m.",
+   "uses": null,
+   "tables": [
+    {
+     "title": "Table 17.11",
+     "columns": [
+      "Transport network",
+      "Buffer either side of ROW"
+     ],
+     "rows": [
+      [
+       "Expressways / bypass",
+       "100 m"
+      ],
+      [
+       "National highway",
+       "60 m"
+      ],
+      [
+       "State highway",
+       "30 m"
+      ],
+      [
+       "Railway line",
+       "30 m"
+      ]
+     ]
+    }
+   ],
+   "conditions": [
+    "Buffers lie outside urbanisable limits and only zoning-regulation activities are allowed; State acts with different widths are to be amended (p.152).",
+    "No development in natural conservation zones, planned greens, agriculture areas, recharge areas and water bodies when preparing master plans (p.152)."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 20,
+     "ref": "§17.4.1 (c)"
+    },
+    {
+     "page": 22,
+     "ref": "Table 17.11"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "tod_rp2021_transport",
+   "doc_id": "ncrpb_rp2021_ch06",
+   "category": "tod",
+   "scope": "ncr",
+   "title": "Regional Plan 2021: RRTS and peripheral expressways",
+   "summary": "RRTS corridors identified in the 1999 RITES study (Annexure 6/IV); KMP western and KGP eastern peripheral expressways to connect CNCR towns; orbital rail corridor proposed.",
+   "uses": null,
+   "tables": [],
+   "conditions": [
+    "Peripheral expressways to be implemented on priority in the first phase (p.66–67).",
+    "Rewari–Rohtak rail link via Jhajjar on priority; orbital rail corridor to bypass regional traffic (p.70)."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 12,
+     "ref": "§6.6.1"
+    },
+    {
+     "page": 14,
+     "ref": "RRTS"
+    },
+    {
+     "page": 18,
+     "ref": "orbital rail"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "tod_national",
+   "doc_id": "in_tod_policy_2017",
+   "category": "tod",
+   "scope": "national",
+   "title": "National TOD Policy 2017 (MoHUA)",
+   "summary": "TOD influence zone within walking distance of 500–800 m of transit stations, or along the corridor where stations are about 1 km apart; States frame their own FAR and value-capture rules.",
+   "uses": null,
+   "tables": [],
+   "conditions": [
+    "Advisory policy; the Delhi (500 m), Haryana (800 m, split 500 / 300) and UP policies adopt different zone widths."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 2,
+     "ref": "§2.2"
+    },
+    {
+     "page": 4,
+     "ref": "§5"
+    }
+   ],
+   "requires_tod": true,
+   "quality": null
+  },
+  {
+   "id": "fire_mbbl",
+   "doc_id": "in_mbbl_2016",
+   "category": "fire",
+   "scope": "national",
+   "title": "Model Building Bye-Laws 2016 (TCPO): high-rise and fire chapters",
+   "summary": "Chapter 5 sets peripheral open spaces and fire provisions for high-rise development; the Delhi UBBL 2016, Haryana HBC 2017 and UP byelaws 2025 adapt these with their own thresholds.",
+   "uses": null,
+   "tables": [],
+   "conditions": [
+    "Model text; not binding by itself (p.6, p.81)."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 11,
+     "ref": "contents, ch. 5"
+    }
+   ],
+   "requires_tod": false,
+   "quality": null
+  },
+  {
+   "id": "tod_up_2022",
+   "doc_id": "up_tod_2022",
+   "category": "tod",
+   "scope": "state:Uttar Pradesh",
+   "title": "UP TOD Policy 2022 (Awas Bandhu GO)",
+   "summary": "Three TOD zone types: corridor zones 500 m either side of metro / BRTS lines, radial zones of 1.5 km around RRTS and HSR stations, and master-plan high-potential nodes; TOD FAR 2.5 to 5.0 by area type and road width with coverage 50% / 45% / 40%.",
+   "uses": null,
+   "tables": [
+    {
+     "title": "Clause 3.4.4 (read from Hindi OCR; verify on p.7)",
+     "columns": [
+      "Area type",
+      "Max coverage",
+      "TOD FAR by ROW (12 m / 12–18 m / above 18 m)"
+     ],
+     "rows": [
+      [
+       "Built-up area",
+       "50%",
+       "2.5 / 3.5 / 4.0"
+      ],
+      [
+       "Developed area",
+       "45%",
+       "3.0 / 4.0 / 4.0"
+      ],
+      [
+       "Undeveloped area",
+       "40%",
+       "3.5 / 4.0 / 5.0"
+      ]
+     ]
+    }
+   ],
+   "conditions": [
+    "Zonal development plan for the TOD zone must be approved before TOD schemes are sanctioned (3.2.2, p.4).",
+    "Schemes above 1 ha must mix uses in the ratios of clause 3.4.3; below 1 ha the existing use keeps 70% with 30% TOD use (p.5–6).",
+    "The OCR of this scan reads the digit 1 as 4 in places (e.g. 'National TOD Policy 2047'); the radial zone is read as 1.5 km, consistent with the 1.5 km station zones used by NCRTC and Haryana.",
+    "Relaxation of para 3.2.2 was issued on 7 July 2023 (up_tod_relax_2023)."
+   ],
+   "incentives": [],
+   "cites": [
+    {
+     "page": 2,
+     "ref": "§3.1.6 zone types"
+    },
+    {
+     "page": 4,
+     "ref": "§3.2.2"
+    },
+    {
+     "page": 5,
+     "ref": "§3.4.3"
+    },
+    {
+     "page": 6,
+     "ref": "§3.4.3"
+    },
+    {
+     "page": 7,
+     "ref": "§3.4.4"
+    }
+   ],
+   "requires_tod": true,
+   "quality": "ocr"
   }
  ],
  "flags": [
@@ -3579,12 +7774,13 @@
    "title": "TOD FAR is stated two ways",
    "detail": "NCRTC's document quotes the UP TOD Policy as allowing FAR of up to 5 in the TOD zone. The Byelaws 2025 instead give TOD FAR as 150% to 350% of base FAR by road width, and unrestricted on 45 m roads: group housing in a non-built-up area on a 24 to 45 m road has a base of 2.50 and a maximum of 8.75.",
    "rule": "R3",
-   "standing": "The Byelaws say State sectoral policies prevail where the two differ (clause 1.6, p.19). The TOD Policy 2022 itself is not loaded, so check its current text before relying on either figure.",
+   "standing": "The Byelaws say State sectoral policies prevail where the two differ (clause 1.6, p.19). The UP TOD Policy 2022 (loaded as a Hindi scan) gives TOD FAR of 2.5 to 5.0 by area type and road width, so the NCRTC figure of 5 is its upper value; the policy's figures should be read from the OCR card with care.",
    "cards": [
     "far_ncrtc",
     "far_bbl_tod",
     "tod_ncrtc",
-    "tod_bbl"
+    "tod_bbl",
+    "tod_up_2022"
    ]
   },
   {
@@ -3680,6 +7876,133 @@
    "standing": "Not confirmed either way.",
    "cards": [
     "far_notif"
+   ]
+  },
+  {
+   "id": "f_ncr_tod_width",
+   "categories": [
+    "tod"
+   ],
+   "needs_tod": false,
+   "scope": null,
+   "kind": "inconsistency",
+   "title": "TOD zone widths differ across the four NCR states",
+   "detail": "Delhi: 500 m either side of metro corridors and a 500 m node at RRTS stations (MPD-2047 §4.2.1; TOD Policy 2026). Haryana: 800 m from the ROW of the MRTS road, split into an intense zone (first 500 m) and a transition zone (500–800 m) (TOD Policy 2016 clause 5), with 1.5 km station influence zones on the RRTS corridor maps. Uttar Pradesh: 500 m corridor zones for metro and a 1.5 km radial zone around RRTS and HSR stations (UP TOD Policy 2022 §3.1.6). National TOD Policy 2017: 500–800 m.",
+   "rule": null,
+   "standing": "Each State's policy applies inside its own territory; the Regional Plan does not fix a width. Across a state border the same RRTS station can have a 500 m node on the Delhi side and a 1.5 km zone on the UP or Haryana side.",
+   "cards": [
+    "tod_mpd",
+    "tod_dda_2026",
+    "tod_hr",
+    "tod_up_2022",
+    "tod_national",
+    "far_bbl_tod"
+   ]
+  },
+  {
+   "id": "f_ncr_tod_far",
+   "categories": [
+    "tod",
+    "far"
+   ],
+   "needs_tod": false,
+   "scope": null,
+   "kind": "inconsistency",
+   "title": "TOD FAR is set on different bases in each state",
+   "detail": "Delhi grants a flat base FAR 400 and maximum 500 on TOD plots of 2000 sq m and above. Haryana caps FAR at 3.5 (intense) and 2.5 (transition) with density 600 / 430 persons per acre. UP's 2025 byelaws give 150% to 350% of the base FAR by road width inside TOD zones, while the UP TOD Policy 2022 gives TOD FAR 2.5 to 5.0 by area type and road width; a separate TOD policy for Noida, Greater Noida and YEIDA is still to be notified under the 2026 model regulations.",
+   "rule": null,
+   "standing": "Not a legal conflict: each applies within its own State. It matters for a corridor-wide comparison, which should quote the base each policy uses (absolute FAR versus a multiple of the base).",
+   "cards": [
+    "tod_mpd",
+    "tod_hr",
+    "far_bbl_tod",
+    "tod_up_2022",
+    "lu_upm_mixed"
+   ]
+  },
+  {
+   "id": "f_ncr_gh_far",
+   "categories": [
+    "far"
+   ],
+   "uses": [
+    "group_housing"
+   ],
+   "needs_tod": false,
+   "scope": null,
+   "kind": "inconsistency",
+   "title": "Group housing FAR ranges from 1.75 to 3.50 across NCR authorities",
+   "detail": "Delhi MPD-2047: FAR 200 at 40% coverage (300 for ARHC). Haryana HBC 2017: 175% at 35% coverage. UP byelaws 2025: base 1.50 (built-up) or 2.50 (non-built-up), maximum up to unrestricted on 45 m roads. UP Model Building Regulations 2026 for Noida, Greater Noida and YEIDA: base 3.50, maximum 7.00 / 10.50 / unrestricted. Noida regulations: 2.75; YEIDA 2010 regulations: 3.00. BIDA (Rajasthan): standard BAR 2.00 on plots, with purchasable and green-building additions.",
+   "rule": null,
+   "standing": "Each figure binds in its own area. The UP 2026 regulations supersede the Noida / YEIDA figures for new permissions; the older regulations govern earlier allotments (regulation 1.7 of the Noida regulations).",
+   "cards": [
+    "far_mpd_gh",
+    "far_hbc_gh",
+    "far_bbl_gh",
+    "far_upm_gh",
+    "far_noida_br",
+    "far_yeida_br",
+    "far_bida"
+   ]
+  },
+  {
+   "id": "f_ncr_parking_gh",
+   "categories": [
+    "parking"
+   ],
+   "uses": [
+    "group_housing"
+   ],
+   "needs_tod": false,
+   "scope": null,
+   "kind": "inconsistency",
+   "title": "Parking per dwelling unit is counted differently in each state",
+   "detail": "Delhi: 0.5 to 2.0 ECS per unit by carpet-area slab, with a 30% deduction within 500 m of a metro station (MPD-2047 Table 11.7). Haryana: 1.5 ECS per unit plus 5% for EWS flats (HBC Code 7.1). UP industrial authorities: 1.0 to 1.5 ECS per unit by floor area plus 10% visitors (2026 regulations §3.3.4.3); Noida's earlier norm was 1 ECS per 80 sq m of FAR. Haryana TOD: 0.5 to 1.5 ECS by carpet area.",
+   "rule": null,
+   "standing": "No cross-state rule; the ECS area itself also differs (Delhi 23 / 28 / 32 sq m; Haryana 23 / 28 / 32; Noida 20 / 30).",
+   "cards": [
+    "park_mpd",
+    "park_hbc",
+    "park_upm",
+    "park_noida_br",
+    "tod_hr"
+   ]
+  },
+  {
+   "id": "f_ncr_buffers",
+   "categories": [
+    "open_green",
+    "setbacks_roads"
+   ],
+   "needs_tod": false,
+   "scope": null,
+   "kind": "check",
+   "title": "Regional Plan green buffers must be carried into State acts and plans",
+   "detail": "Regional Plan 2021 Table 17.11 requires minimum green buffers of 100 m along expressways, 60 m along national highways and 30 m along state highways and railway lines, outside urbanisable limits, and says State acts with different widths are to be amended. The Haryana development plans loaded show 100 m green belts along KMP and major roads on their drawings; the UP and Delhi documents loaded do not restate these widths.",
+   "rule": "R1",
+   "standing": "The Regional Plan prevails within NCR (rule R1). Whether each State plan complies has to be checked plan by plan.",
+   "cards": [
+    "og_rp2021_buffers",
+    "lu_rp2021_zones"
+   ]
+  },
+  {
+   "id": "f_dda_tod_wording",
+   "categories": [
+    "tod",
+    "affordable"
+   ],
+   "needs_tod": false,
+   "scope": "state:Delhi",
+   "kind": "inconsistency",
+   "title": "Delhi's TOD residential share is worded two ways",
+   "detail": "The TOD Policy notified on 6 April 2026 (MPD-2021 chapter 20) earmarks 65% of FAR for units under 100 sq m built-up area; MPD-2047 (notified 20 August 2026) earmarks 65% for units under 60 sq m carpet area and drops the minimum-utilisation clause.",
+   "rule": null,
+   "standing": "MPD-2047 is the later notification and the operative master plan; the regulations on TOD charges of 6 April 2026 remain in force. DDA should be asked which wording applies to schemes submitted between the two dates.",
+   "cards": [
+    "tod_mpd",
+    "tod_dda_2026",
+    "fee_dda_tod"
    ]
   }
  ]

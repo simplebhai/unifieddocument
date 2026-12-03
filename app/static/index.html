@@ -116,9 +116,9 @@
         <div id="map"></div>
         <div class="where">
           <h3 id="w-title">Click the map</h3>
-          <div id="w-body"><p class="hint">Click any point: an authority area, an RRTS station's influence zone, or the strip along the track. The cards below then show only the documents that govern that spot. Until you click, every loaded document is shown.</p></div>
+          <div id="w-body"><p class="hint">Click any point in the National Capital Region: the state sub-region, the district and its development plan, an authority area or an RRTS influence zone. The cards below then show only the documents that govern that spot. Until you click, every loaded document is shown.</p></div>
           <div class="row" style="margin:0"><div><label for="mx-base">Basemap</label><select id="mx-base"></select></div><div class="grow"><label for="w-pick">or pick a place</label><select id="w-pick"></select></div><button class="ghost" id="w-clear" type="button">Show all areas</button></div>
-          <p class="hint" style="margin:10px 0 0">Map engine: GeoLibre (MapLibre). Authority areas are drawn as tehsil boundaries from OpenStreetMap, as an approximation: the notified development areas and municipal limits are not loaded. Influence zones are drawn as the Meerut plan defines them (1.5 km at stations, 500 m along the track).</p>
+          <p class="hint" style="margin:10px 0 0">Map engine: GeoLibre (MapLibre). NCR districts are Census 2011 boundaries (DataMeet, CC-BY 2.5 IN); Hapur, Shamli, Charkhi Dadri, Khairthal-Tijara and Kotputli-Behror are shown inside their parent districts. Corridor authority areas are tehsil boundaries from OpenStreetMap. Only the Delhi–Meerut RRTS alignment is drawn; the SKK–Gurugram–Bawal and Delhi–Panipat–Karnal corridors are covered by cards but not yet by map geometry. Influence zones: 1.5 km at stations, 500 m along the track.</p>
         </div>
       </div>
       <div class="cats" id="mx-cats"></div>
@@ -398,11 +398,11 @@ const BASEMAPS = {
   satellite: {label: 'Satellite', url: 'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', attr: 'Imagery &copy; Esri, Maxar, Earthstar Geographics'},
 };
 async function initMatrix() {
-  MX.geo = await get('/static/geo.json');
-  const GL = GeoLibre, F = MX.geo.features, of = k => ({type: 'FeatureCollection', features: F.filter(f => f.properties.kind === k)});
+  [MX.geo, MX.ncr] = await Promise.all([get('/static/geo.json'), get('/static/ncr_districts.json')]);
+  const GL = GeoLibre, F = MX.geo.features, N = MX.ncr.features, of = k => ({type: 'FeatureCollection', features: F.filter(f => f.properties.kind === k)}), ofN = k => ({type: 'FeatureCollection', features: N.filter(f => f.properties.kind === k)});
   const sources = {}, bl = [];
   for (const [id, b] of Object.entries(BASEMAPS)) { sources['bm_' + id] = {type: 'raster', tiles: [b.url], tileSize: 256, maxzoom: 18, attribution: b.attr}; bl.push({id: 'bm_' + id, type: 'raster', source: 'bm_' + id, layout: {visibility: id === 'streets' ? 'visible' : 'none'}}); }
-  const map = MX.map = new maplibregl.Map({container: 'map', style: {version: 8, sources, layers: [{id: 'bg', type: 'background', paint: {'background-color': '#eef1f5'}}, ...bl]}, center: [77.58, 28.83], zoom: 9.3});
+  const map = MX.map = new maplibregl.Map({container: 'map', style: {version: 8, sources, layers: [{id: 'bg', type: 'background', paint: {'background-color': '#eef1f5'}}, ...bl]}, center: [77.1, 28.45], zoom: 7.1});
   map.addControl(new maplibregl.NavigationControl({showCompass: false}));
   $('#mx-base').innerHTML = Object.entries(BASEMAPS).map(([k, b]) => `<option value="${k}">${b.label}</option>`).join('') + '<option value="none">None</option>';
   $('#mx-base').addEventListener('change', e => Object.keys(BASEMAPS).forEach(k => map.setLayoutProperty('bm_' + k, 'visibility', k === e.target.value ? 'visible' : 'none')));
@@ -410,14 +410,18 @@ async function initMatrix() {
   const OR = '#eb6834', RED = '#b23c12', BLUE = '#2a6fdb', V = (id, name, fc, st) => GL.vectorLayer(id, name, fc, st);
   const stations = {type: 'FeatureCollection', features: F.filter(f => f.properties.kind === 'station')};
   const authLabels = {type: 'FeatureCollection', features: F.filter(f => f.properties.kind === 'authority').map(f => ({type: 'Feature', properties: {t: f.properties.authority + ': ' + f.properties.name}, geometry: {type: 'Point', coordinates: centroid(f.geometry)}}))};
+  const GREEN = '#2e7d4f';
   GL.createLayerSync(map).sync([
-    V('district', 'Districts', of('district'), {fillOpacity: 0, strokeColor: '#555555', strokeWidth: 1, strokeOpacity: 1, strokeDash: [4, 3]}),
+    V('ncr_state', 'NCR sub-regions (state)', ofN('state'), {fillOpacity: 0, strokeColor: GREEN, strokeWidth: 2.2, strokeOpacity: 1}),
+    V('ncr_district', 'NCR districts', ofN('district'), {fillColor: GREEN, fillOpacity: 0.05, strokeColor: GREEN, strokeWidth: 0.8, strokeOpacity: 0.9, strokeDash: [2, 2]}),
+    V('district', 'Corridor districts (Ghaziabad, Meerut)', of('district'), {fillOpacity: 0, strokeColor: '#555555', strokeWidth: 1, strokeOpacity: 1, strokeDash: [4, 3]}),
     V('authority', 'Authority areas', of('authority'), {fillColor: BLUE, fillOpacity: 0.08, strokeColor: BLUE, strokeWidth: 1.5, strokeOpacity: 1}),
     V('tod_track', 'Track influence strip (500 m)', of('tod_track'), {fillColor: OR, fillOpacity: 0.22, strokeWidth: 0, strokeOpacity: 0}),
     V('tod_station', 'Station influence zones (1.5 km)', of('tod_station'), {fillColor: OR, fillOpacity: 0.12, strokeColor: OR, strokeWidth: 1, strokeOpacity: 1}),
     V('corridor', 'RRTS corridor', of('corridor'), {strokeColor: RED, strokeWidth: 2.5, strokeOpacity: 1}),
     V('stations', 'Stations', stations, {fillColor: RED, fillOpacity: 1, strokeColor: '#ffffff', strokeWidth: 1.5, strokeOpacity: 1, circleRadius: 4}),
   ]);
+  authLabels.features.push(...N.filter(f => f.properties.kind === 'district').map(f => ({type: 'Feature', properties: {t: f.properties.name}, geometry: {type: 'Point', coordinates: centroid(f.geometry)}})));
   map.addSource('mx_labels', {type: 'geojson', data: authLabels});
   map.addLayer({id: 'mx_labels', type: 'symbol', source: 'mx_labels', layout: {'text-field': ['get', 't'], 'text-size': 12, 'text-font': ['Noto Sans Regular']}, paint: {'text-color': BLUE, 'text-halo-color': '#fff', 'text-halo-width': 1.5}});
   const pop = new maplibregl.Popup({closeButton: false, closeOnClick: false, offset: 8});
@@ -428,7 +432,8 @@ async function initMatrix() {
   map.on('click', e => locate(e.lngLat.lng, e.lngLat.lat));
   const st = F.filter(f => f.properties.kind === 'station').sort((a, b) => b.geometry.coordinates[1] - a.geometry.coordinates[1]);
   $('#w-pick').innerHTML = '<option value="">Choose…</option><optgroup label="RRTS stations (north to south)">' + st.map(f => `<option value="${f.geometry.coordinates.join(',')}">${esc(f.properties.name)}</option>`).join('') + '</optgroup><optgroup label="Authority areas">' +
-    F.filter(f => f.properties.kind === 'authority').map(f => { const c = centroid(f.geometry); return `<option value="${c.join(',')}">${esc(f.properties.authority)}: ${esc(f.properties.name)} (centre)</option>`; }).join('') + '</optgroup>';
+    F.filter(f => f.properties.kind === 'authority').map(f => { const c = centroid(f.geometry); return `<option value="${c.join(',')}">${esc(f.properties.authority)}: ${esc(f.properties.name)} (centre)</option>`; }).join('') + '</optgroup><optgroup label="NCR districts (centre)">' +
+    N.filter(f => f.properties.kind === 'district').sort((a, b) => (a.properties.state + a.properties.name).localeCompare(b.properties.state + b.properties.name)).map(f => { const c = centroid(f.geometry); return `<option value="${c.join(',')}">${esc(f.properties.state)}: ${esc(f.properties.name)}</option>`; }).join('') + '</optgroup>';
   $('#w-pick').addEventListener('change', e => { if (!e.target.value) return; const [x, y] = e.target.value.split(',').map(Number); map.flyTo({center: [x, y], zoom: 12, duration: 600}); locate(x, y); });
   $('#w-clear').addEventListener('click', () => { MX.ctx = null; MX.marker.remove(); $('#w-pick').value = ''; $('#w-title').textContent = 'All areas'; $('#w-body').innerHTML = '<p class="hint">Showing every loaded document. Click the map to narrow to one spot.</p>'; loadMatrixCards(); });
   $('#mx-use').addEventListener('change', loadMatrixCards);
@@ -441,22 +446,26 @@ function locate(x, y) {
   const dist = F.find(f => f.properties.kind === 'district' && inGeom(pt, f.geometry));
   const izs = F.filter(f => f.properties.kind === 'tod_station' && inGeom(pt, f.geometry));
   const track = F.some(f => f.properties.kind === 'tod_track' && inGeom(pt, f.geometry));
-  MX.ctx = {authority: auth ? auth.properties.authority : '', stations: izs.map(f => f.properties.station), in_tod: izs.length > 0 || track};
+  const nd = MX.ncr.features.find(f => f.properties.kind === 'district' && inGeom(pt, f.geometry));
+  const state = nd ? nd.properties.state : '';
+  const authority = auth ? auth.properties.authority : (nd && nd.properties.body ? nd.properties.body : '');
+  MX.ctx = {authority, state, stations: izs.map(f => f.properties.station), in_tod: izs.length > 0 || track};
   MX.marker.setLngLat([x, y]).addTo(MX.map);
   const layers = [];
   if (auth) layers.push(`<b>${esc(auth.properties.authority)}</b> area: ${esc(auth.properties.name)} (${esc(auth.properties.plan_area)} master plan)`);
+  else if (nd && nd.properties.body) layers.push(`<b>${esc(nd.properties.body)}</b>: ${esc(nd.properties.plan)} — district-level approximation, the notified plan area is not drawn`);
   else if (dist) layers.push(`${esc(dist.properties.name)}, outside the mapped authority areas`);
-  else layers.push('Outside Ghaziabad and Meerut districts: only State-wide and NCR-wide documents are shown');
   izs.forEach(f => layers.push(`<b>TOD influence zone</b> of ${esc(f.properties.station)} station (1.5 km)`));
   if (track) layers.push('<b>Track influence strip</b> (500 m either side of the RRTS line)');
-  layers.push('Uttar Pradesh: State Acts, rules and byelaws apply'); layers.push('National Capital Region: the Regional Plan applies');
+  if (nd) { layers.push(`<b>${esc(nd.properties.name)}</b> district, ${esc(state)} sub-region of NCR: ${esc(state)} Acts, rules, byelaws and policies apply`); layers.push('National Capital Region: the Regional Plan 2021 applies (Draft 2041 loaded)'); }
+  else layers.push('Outside the NCR districts: only national and NCR-wide documents are shown');
   $('#w-title').textContent = `Selected point: ${y.toFixed(4)}° N, ${x.toFixed(4)}° E`;
   $('#w-body').innerHTML = `<p style="margin:0">This point lies inside ${layers.length} overlapping jurisdictions:</p><ul>${layers.map(l => `<li>${l}</li>`).join('')}</ul>`;
   loadMatrixCards();
 }
 async function loadMatrixCards() {
   const p = new URLSearchParams({category: MX.cat, use: $('#mx-use').value || 'all'});
-  if (MX.ctx) { p.set('located', 'true'); p.set('authority', MX.ctx.authority); p.set('in_tod', MX.ctx.in_tod); MX.ctx.stations.forEach(s => p.append('station', s)); }
+  if (MX.ctx) { p.set('located', 'true'); p.set('authority', MX.ctx.authority); p.set('state', MX.ctx.state || ''); p.set('in_tod', MX.ctx.in_tod); MX.ctx.stations.forEach(s => p.append('station', s)); }
   const d = await get('/api/regmatrix', p);
   $('#mx-cats').innerHTML = d.categories.map(c => `<button data-cat="${c.id}" class="${c.id === MX.cat ? 'on' : ''}">${esc(c.label)} <span class="n">${d.counts[c.id] || 0}</span></button>`).join('');
   if (!$('#mx-use').options.length) $('#mx-use').innerHTML = d.uses.map(u => `<option value="${u.id}">${esc(u.label)}</option>`).join('');

@@ -153,10 +153,11 @@ LEVEL_STANDING = {
     1: "Highest in the order within NCR: no development may violate the Regional Plan (rule R1).",
     2: "State Act: rules, byelaws and plans are made under it (rule R2).",
     3: "State rule, policy or notification: prevails over the building byelaws where they differ (rule R3).",
-    4: "State byelaws: apply in every development area of Uttar Pradesh. State sectoral policies prevail over them where they differ (rule R3).",
+    4: "State byelaws or building code: apply in every development area of the State. State sectoral policies prevail over them where they differ (rule R3).",
     5: "Master plan: governs within its own development area and must conform to the Regional Plan (rules R1 and R4).",
     6: "Zonal plan: prepared within the master plan (rule R4).",
     7: "Project document: sets no rules of its own. The project must accord with the master plan (rule R5).",
+    8: "National model code or standard: advisory; binds only as adopted by a State or authority.",
     9: "Reference only: does not bind.",
 }
 
@@ -178,7 +179,7 @@ def _docs():
 
 
 @app.get("/api/regmatrix")
-def regmatrix(category: str = "far", use: str = "all", located: bool = False, authority: str = "",
+def regmatrix(category: str = "far", use: str = "all", located: bool = False, authority: str = "", state: str = "",
               in_tod: bool = False, station: list[str] = Query(None)):
     """Click-to-compare matrix: the document cards that apply at a location, for one planning parameter."""
     reg, docs, station = _reg(), _docs(), station or []
@@ -187,11 +188,13 @@ def regmatrix(category: str = "far", use: str = "all", located: bool = False, au
             return True
         if needs_tod and not in_tod:
             return False
-        if not scope or scope in ("state", "ncr"):
+        if not scope or scope in ("state", "ncr", "national"):
             return True
         kind, _, val = scope.partition(":")
+        if kind == "state":
+            return state == val
         if kind == "authority":
-            return authority == val
+            return authority in val.split("|") or any(a in authority.split(" / ") for a in val.split("|"))
         if kind == "station":
             return bool(set(val.split("|")) & set(station))
         return True
@@ -219,6 +222,19 @@ def _card_text(c):
     return " ".join(parts).lower()
 
 
+STATE_OF_REGION = {"UP NCR": "Uttar Pradesh", "Delhi–Meerut corridor": "Uttar Pradesh", "Haryana NCR": "Haryana", "Rajasthan NCR": "Rajasthan", "Delhi": "Delhi"}
+
+def region_match(doc_region, region):
+    """Does a document filed under doc_region apply in the selected region? State-wide and NCR-wide documents
+    apply in every region of their State / the NCR; national documents everywhere."""
+    r = doc_region or ""
+    if not region or r == region or r in ("NCR (all regions)", "India", "General"):
+        return True
+    if r.endswith("(all regions)"):
+        return STATE_OF_REGION.get(region) == r.replace(" (all regions)", "")
+    return False
+
+
 @app.get("/api/rules")
 def rules_search(q: str = "", category: str = "", use: str = "all", body: str = "", region: str = ""):
     """Search the curated, page-cited rules (not raw page text). Every word of the query must appear in a card."""
@@ -234,8 +250,7 @@ def rules_search(q: str = "", category: str = "", use: str = "all", body: str = 
         e = _enrich(c, docs)
         if body and e["body"] != body:
             continue
-        r = docs[c["doc_id"]]["region"] or ""
-        if region and not (region in r or "all regions" in r or r == "General"):
+        if not region_match(docs[c["doc_id"]]["region"], region):
             continue
         text = _card_text(c) + " " + e["body"].lower() + " " + catlabel[c["category"]].lower()
         tokens = set(re.findall(r"[a-z0-9]+", text.replace("floor area ratio", "far").replace("fsi", "far").replace("transit oriented", "tod").replace("equivalent car space", "ecs")))
@@ -263,8 +278,7 @@ def rulegrid(use: str = "all", region: str = ""):
     """Bodies x planning parameters, from the curated rules: figures, note only, or nothing."""
     reg, docs = _reg(), _docs()
     def in_region(d):
-        r = d["region"] or ""
-        return not region or region in r or "all regions" in r or r == "General"
+        return region_match(d["region"], region)
     grid, bodies = {}, set()
     for c in reg["cards"]:
         d = docs[c["doc_id"]]
@@ -275,7 +289,7 @@ def rulegrid(use: str = "all", region: str = ""):
         kind = "figures" if (c["tables"] or c["conditions"]) and c["quality"] not in ("ocr", "map") else "notes"
         cell[kind] += 1
         cell["titles"].append(c["title"])
-    regions = sorted({r for d in docs.values() for r in [d["region"]] if r and "all regions" not in r and r != "General"})
+    regions = sorted({r for d in docs.values() for r in [d["region"]] if r and "all regions" not in r and r not in ("General", "India")})
     return {"categories": reg["categories"], "uses": reg["uses"], "bodies": sorted(bodies), "grid": grid, "regions": regions}
 
 

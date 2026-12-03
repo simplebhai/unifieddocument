@@ -1,7 +1,9 @@
 # Multi-Agency Regional Growth & Policy Coordination Platform
 
-A workspace for reading the plans of several governing bodies side by side. Pilot region: the Delhi–Meerut corridor
-(NCRPB, NCRTC, GDA, MDA, Government of Uttar Pradesh rules, plus adjacent and reference documents).
+A workspace for reading the plans of several governing bodies side by side across the whole National Capital Region:
+Delhi (DDA), Haryana (DTCP, 26 development plans), Uttar Pradesh (state rules and the Noida, Greater Noida and YEIDA
+authorities, plus the Delhi–Meerut corridor pilot with GDA and MDA), Rajasthan (BIDA and UDH), the NCR Planning Board
+and the national model codes (MoHUA, BIS). 179 documents, 10,200 indexed pages, 114 page-cited rule cards.
 
 ## What works now
 
@@ -18,8 +20,6 @@ A workspace for reading the plans of several governing bodies side by side. Pilo
 6. **Automatic intake** – give a link (Documents tab, or `data/sources.csv`) or drop a PDF in `source_pdfs/`. The
    app downloads it, works out how to read it (real text, scan in English or Hindi, or Hindi in a legacy font),
    suggests title, type, legal level, draft status, year and language, extracts the text and re-indexes.
-
-Not built yet: map-based filtering and spatial conflict checks (need boundary layers).
 
 No cloud service is used. Everything runs on one computer.
 
@@ -70,7 +70,21 @@ Click the map (authority area, RRTS station influence zone, or the track strip) 
 
 Map engine: the map is drawn with GeoLibre's headless engine (opengeos/GeoLibre, MIT; MapLibre GL JS 6). Rebuild the bundle with `sh geolibre/build.sh` (Node 20+); output goes to `app/static/geolibre/`. Basemaps are Esri streets and imagery tiles (keyless, need internet), or none.
 
-Data: `data/regulations.json` (built by `pipeline/build_regulations.py`, every figure cited to a PDF page), `app/static/geo.json` (OSM tehsils, stations, 1.5 km and 500 m influence zones). Limits: authority areas are tehsil approximations; GDA has map sheets only; the TOD Policy 2022 is not loaded; scanned Hindi notifications show no figures. Base-map tiles need internet on your machine; the vector layers work without them.
+Data: `data/regulations.json` (built by `pipeline/build_regulations.py` and `pipeline/ncr_cards.py`, every figure cited to a PDF page), `app/static/geo.json` (OSM tehsils, stations, 1.5 km and 500 m influence zones on the Delhi–Meerut corridor) and `app/static/ncr_districts.json` (the 24 NCR districts and Delhi, Census 2011 boundaries from DataMeet, CC-BY 2.5 IN, each tagged with its state and the development plan loaded for it). Clicking a district gives the state (so Delhi, Haryana, UP or Rajasthan cards apply), the district's plan body and the NCR-wide documents. Limits: district boundaries are 2011 (Hapur, Shamli, Charkhi Dadri, Khairthal-Tijara and Kotputli-Behror sit inside their parent districts); notified development-plan areas are not drawn, so a district stands in for its plan; only the Delhi–Meerut RRTS alignment is drawn; GDA has map sheets only. Base-map tiles need internet on your machine; the vector layers work without them.
+
+## NCR document set
+
+`C:\IITK\THESIS\DOCUMENT\NCR` on the author's PC holds 154 official PDFs (about 900 MB), listed with their source links in `data/sources_ncr.csv` and tagged in `data/manifest.csv` (`pipeline/ncr_manifest.py`). Per-page text is in `data/pages/<doc_id>.jsonl` (`src` = text, ocr, empty or unread); text pages were extracted with pdftotext, scanned pages with tesseract (eng, or hin+eng for Hindi notifications). Three large scans were left unread (the UP construction manual, the Hindi copy of the 2026 model regulations, and a duplicate of the UP TOD policy).
+
+What the cards cover, by state:
+
+- **Delhi**: MPD-2047 (notified 20 Aug 2026) development control norms for residential, commercial, industrial, warehousing and LDA; setbacks; parking (Table 11.7); TOD (ch. 4.2), High Density Corridor (ch. 4.3), land pooling (ch. 4.1), TDR and regeneration; mixed-use streets; the TOD Policy of 6 April 2026 and its charges (Rs 10,000 per sq m); UBBL 2016 green-building and high-rise provisions.
+- **Haryana**: Haryana Building Code 2017 as consolidated to 13 Aug 2026 (FAR, coverage, setbacks, parking, green incentives); TOD Policy 2016 with its 2017–2026 amendments (RRTS corridors to Bawal and Karnal); TDR Policy 2021; Mixed Land Use Policy 2026; Affordable Housing Policy 2013; DDJAY 2016; NILP 2024; GMUC Development Plan 2031 and the populations of the other loaded plans.
+- **Uttar Pradesh**: the 2025 model byelaws (existing cards); the Model Building Regulations 2026 for industrial development authorities (group housing base FAR 3.50, industry, commercial, parking, mixed use); the Noida and YEIDA regulations kept for earlier allotments; the UP TOD Policy 2022 (Hindi scan, OCR); Noida MP 2031, Greater Noida Draft MP 2041, YEIDA MP 2041.
+- **Rajasthan**: BIDA Model Building Bye-Laws 2021 (Hindi gazette), the BKT master plan, Township Policy 2024.
+- **NCR and national**: Regional Plan 2021 policy zones, green buffers (Table 17.11) and transport; National TOD Policy 2017; Model Building Bye-Laws 2016.
+
+Cross-state flags on the Conflicts tab compare TOD zone widths, TOD FAR, group-housing FAR, parking norms and the Regional Plan buffers. Not obtained: URDPFI Vol I, the Rajasthan Model Building Regulations 2025, the Alwar, Hapur-Pilkhuwa and Bulandshahr-Khurja master plans and the Delhi Sub-Regional Plan (see the failed rows in `data/sources_ncr.csv`).
 
 ## Tabs
 
